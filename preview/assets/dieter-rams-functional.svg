@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <pattern id="braun-dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.5" fill="#141517" opacity="0.72"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="440" fill="#E5E6E8"/>
+  <rect x="0.5" y="0.5" width="799" height="439" fill="none" stroke="#C5C8CE"/>
+
+  <!-- Chassis Top Bar -->
+  <rect x="36" y="24" width="728" height="38" rx="6" fill="#F2F3F4" stroke="#C5C8CE"/>
+  <circle cx="58" cy="43" r="5" fill="#EA5413"/>
+  <text x="74" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#141517">02 // DIETER RAMS FUNCTIONAL</text>
+  <text x="748" y="47" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5C616A">WENIGER, ABER BESSER</text>
+
+  <!-- Main Faceplate -->
+  <rect x="36" y="78" width="728" height="278" rx="10" fill="#F2F3F4" stroke="#C5C8CE"/>
+  <line x1="37" y1="79" x2="763" y2="79" stroke="#FFFFFF" stroke-width="1.5"/>
+
+  <!-- Left Typography & Controls -->
+  <text x="64" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.5" fill="#EA5413">MOD. 06 // PRECISION INSTRUMENT</text>
+  <text x="64" y="160" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" fill="#141517">博朗工业与橙色指示灯</text>
+  <text x="64" y="192" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#5C616A">哑光浅灰机身、纯黑精密刻度与唯一功能性橙键</text>
+  <text x="64" y="214" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#5C616A">克制到极致的德系工业秩序感，零多余装饰</text>
+
+  <!-- Recessed Slider -->
+  <rect x="64" y="238" width="318" height="10" rx="5" fill="#DCDFE2" stroke="#C5C8CE"/>
+  <rect x="64" y="238" width="212" height="10" rx="5" fill="#141517"/>
+  <circle cx="276" cy="243" r="8" fill="#F2F3F4" stroke="#141517" stroke-width="2"/>
+  <circle cx="276" cy="243" r="2.5" fill="#EA5413"/>
+
+  <!-- Pill CTA -->
+  <rect x="64" y="274" width="142" height="40" rx="20" fill="#EA5413"/>
+  <text x="135" y="299" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">启动精密模式</text>
+
+  <rect x="218" y="274" width="114" height="40" rx="20" fill="#E5E6E8" stroke="#C5C8CE"/>
+  <text x="275" y="299" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#141517">0.02 dB</text>
+
+  <!-- Right Hardware Panel -->
+  <rect x="438" y="102" width="300" height="230" rx="8" fill="#DCDFE2" stroke="#C5C8CE"/>
+  <rect x="454" y="118" width="136" height="136" rx="6" fill="#E5E6E8" stroke="#C5C8CE"/>
+  <rect x="462" y="126" width="120" height="120" fill="url(#braun-dots)"/>
+
+  <!-- Rotary Dial -->
+  <circle cx="662" cy="186" r="54" fill="#F2F3F4" stroke="#C5C8CE" stroke-width="2"/>
+  <circle cx="662" cy="186" r="38" fill="#E5E6E8" stroke="#141517" stroke-width="1.5"/>
+  <line x1="662" y1="186" x2="684" y2="156" stroke="#EA5413" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="662" cy="186" r="4" fill="#141517"/>
+
+  <rect x="454" y="268" width="268" height="48" rx="4" fill="#F2F3F4" stroke="#C5C8CE"/>
+  <text x="470" y="290" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#5C616A">FREQ OUTPUT</text>
+  <text x="470" y="307" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#141517">44.10 kHz</text>
+  <circle cx="696" cy="292" r="5" fill="#EA5413"/>
+  <text x="682" y="296" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#141517">ACTIVE</text>
+
+  <rect x="36.0" y="384" width="136.0" height="24" rx="4" fill="#E5E6E8" stroke="#B8BCC4" stroke-width="1"/>
+  <text x="36.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141517" opacity="0.82">#E5E6E8</text>
+  <text x="172.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#141517" opacity="0.62">机身灰</text>
+  <rect x="184.0" y="384" width="136.0" height="24" rx="4" fill="#F2F3F4" stroke="#B8BCC4" stroke-width="1"/>
+  <text x="184.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141517" opacity="0.82">#F2F3F4</text>
+  <text x="320.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#141517" opacity="0.62">面板白</text>
+  <rect x="332.0" y="384" width="136.0" height="24" rx="4" fill="#EA5413" stroke="#B8BCC4" stroke-width="1"/>
+  <text x="332.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141517" opacity="0.82">#EA5413</text>
+  <text x="468.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#141517" opacity="0.62">信号橙</text>
+  <rect x="480.0" y="384" width="136.0" height="24" rx="4" fill="#141517" stroke="#B8BCC4" stroke-width="1"/>
+  <text x="480.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141517" opacity="0.82">#141517</text>
+  <text x="616.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#141517" opacity="0.62">刻度黑</text>
+  <rect x="628.0" y="384" width="136.0" height="24" rx="4" fill="#5C616A" stroke="#B8BCC4" stroke-width="1"/>
+  <text x="628.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141517" opacity="0.82">#5C616A</text>
+  <text x="764.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#141517" opacity="0.62">石墨灰</text>
+</svg>

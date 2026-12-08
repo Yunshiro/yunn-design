@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <rect width="800" height="440" fill="#F6EFE4"/>
+  <rect x="1" y="1" width="798" height="438" fill="none" stroke="#3A2014" stroke-width="2"/>
+
+  <!-- Top bar -->
+  <rect x="36" y="24" width="728" height="36" fill="#ECDEC9" stroke="#3A2014" stroke-width="2"/>
+  <rect x="46" y="33" width="18" height="18" fill="#C8582E" stroke="#3A2014" stroke-width="1.5"/>
+  <text x="74" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2C170E">01 // ADOBE BRUTALISM</text>
+  <text x="750" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6E4B3A">MONOLITHIC DAYLIGHT</text>
+
+  <!-- Main Card with hard shadow -->
+  <rect x="44" y="84" width="728" height="274" fill="#3A2014"/>
+  <rect x="36" y="76" width="728" height="274" fill="#ECDEC9" stroke="#3A2014" stroke-width="2"/>
+
+  <!-- Left Content -->
+  <rect x="64" y="104" width="106" height="22" fill="#6D7F63" stroke="#3A2014" stroke-width="1.5"/>
+  <text x="117" y="119" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFF8F0">NOON SHADOW</text>
+
+  <text x="64" y="168" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="36" font-weight="800" fill="#2C170E">沙漠陶土与正午白</text>
+  <text x="64" y="198" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#6E4B3A">烈日石灰白、赭石赤陶与无模糊焦褐硬投影</text>
+  <text x="64" y="220" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#6E4B3A">零圆角几何建筑墙面，极具暖燥与体量感</text>
+
+  <!-- Primary CTA with hard shadow -->
+  <rect x="68" y="256" width="146" height="42" fill="#3A2014"/>
+  <rect x="64" y="252" width="146" height="42" fill="#C8582E" stroke="#3A2014" stroke-width="2"/>
+  <text x="137" y="278" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#FFF8F0">查看设计规范</text>
+
+  <rect x="226" y="252" width="112" height="42" fill="#F6EFE4" stroke="#3A2014" stroke-width="2"/>
+  <text x="282" y="278" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2C170E">41°C SPEC</text>
+
+  <!-- Right Architectural Monolith Graphic -->
+  <rect x="444" y="102" width="292" height="222" fill="#F6EFE4" stroke="#3A2014" stroke-width="2"/>
+  <polygon points="444,102 606,102 560,256 444,256" fill="#C8582E"/>
+  <polygon points="606,102 686,102 640,256 560,256" fill="#6D7F63"/>
+  <polygon points="686,102 736,102 736,256 640,256" fill="#3A2014"/>
+  <line x1="444" y1="256" x2="736" y2="256" stroke="#3A2014" stroke-width="2"/>
+  <text x="462" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#2C170E">0PX</text>
+  <text x="462" y="311" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#6E4B3A">RADIUS</text>
+  <line x1="546" y1="256" x2="546" y2="324" stroke="#3A2014" stroke-width="1.5"/>
+  <text x="564" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#2C170E">8PX</text>
+  <text x="564" y="311" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#6E4B3A">HARD CAST</text>
+  <line x1="652" y1="256" x2="652" y2="324" stroke="#3A2014" stroke-width="1.5"/>
+  <text x="668" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#C8582E">AA+</text>
+  <text x="668" y="311" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#6E4B3A">CONTRAST</text>
+
+  <rect x="36.0" y="384" width="136.0" height="24" rx="0" fill="#F6EFE4" stroke="#3A2014" stroke-width="1"/>
+  <text x="36.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2C170E" opacity="0.82">#F6EFE4</text>
+  <text x="172.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#2C170E" opacity="0.62">石灰白</text>
+  <rect x="184.0" y="384" width="136.0" height="24" rx="0" fill="#ECDEC9" stroke="#3A2014" stroke-width="1"/>
+  <text x="184.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2C170E" opacity="0.82">#ECDEC9</text>
+  <text x="320.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#2C170E" opacity="0.62">暖沙面</text>
+  <rect x="332.0" y="384" width="136.0" height="24" rx="0" fill="#C8582E" stroke="#3A2014" stroke-width="1"/>
+  <text x="332.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2C170E" opacity="0.82">#C8582E</text>
+  <text x="468.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#2C170E" opacity="0.62">赭石陶</text>
+  <rect x="480.0" y="384" width="136.0" height="24" rx="0" fill="#6D7F63" stroke="#3A2014" stroke-width="1"/>
+  <text x="480.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2C170E" opacity="0.82">#6D7F63</text>
+  <text x="616.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#2C170E" opacity="0.62">鼠尾草</text>
+  <rect x="628.0" y="384" width="136.0" height="24" rx="0" fill="#3A2014" stroke="#3A2014" stroke-width="1"/>
+  <text x="628.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2C170E" opacity="0.82">#3A2014</text>
+  <text x="764.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#2C170E" opacity="0.62">焦褐影</text>
+</svg>

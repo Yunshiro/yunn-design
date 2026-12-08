@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <pattern id="mineral-speck" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="#C49A3A" opacity="0.25"/>
+      <circle cx="12" cy="11" r="0.8" fill="#6C533E" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="440" fill="#E7DAC2"/>
+  <rect width="800" height="440" fill="url(#mineral-speck)"/>
+  <rect x="1" y="1" width="798" height="438" fill="none" stroke="rgba(74,48,28,0.32)" stroke-width="1.5"/>
+
+  <!-- Top Archival Header -->
+  <rect x="36" y="24" width="728" height="36" rx="4" fill="#F1E6D2" stroke="rgba(74,48,28,0.28)" stroke-width="1.5"/>
+  <rect x="46" y="31" width="22" height="22" rx="2" fill="#B8422B"/>
+  <text x="57" y="46" text-anchor="middle" font-family="ui-serif, Georgia, 'Noto Serif SC', 'Songti SC', serif" font-size="11" font-weight="700" fill="#F9F2E4">敦</text>
+  <text x="78" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#2A1D14">10 // DUNHUANG MINERAL</text>
+  <text x="748" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6C533E">MOGAO PIGMENT SPEC</text>
+
+  <!-- Main Archival Plate -->
+  <rect x="36" y="76" width="728" height="278" rx="6" fill="#F1E6D2" stroke="rgba(74,48,28,0.28)" stroke-width="1.5"/>
+  <rect x="42" y="82" width="716" height="266" rx="4" fill="none" stroke="rgba(196,154,58,0.45)" stroke-width="1"/>
+
+  <!-- Left Narrative Column -->
+  <text x="66" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#1D5A7A">CAVE 220 // NATURAL MINERAL</text>
+  <text x="66" y="168" font-family="ui-serif, Georgia, 'Noto Serif SC', 'Songti SC', serif" font-size="35" font-weight="700" fill="#2A1D14">敦煌矿物颜料与风沙</text>
+  <text x="66" y="200" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#6C533E">风化沙岩米、石青蓝、孔雀石绿、氧化朱砂与残金</text>
+  <text x="66" y="222" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#6C533E">粗颗粒哑光矿物肌理，兼具历史厚重感与东方色彩张力</text>
+
+  <rect x="66" y="258" width="144" height="42" rx="3" fill="#1D5A7A"/>
+  <text x="138" y="284" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#F9F2E4">展开壁画色谱</text>
+
+  <rect x="224" y="258" width="122" height="42" rx="3" fill="#E7DAC2" stroke="#9C7426" stroke-width="1.5"/>
+  <text x="285" y="284" text-anchor="middle" font-family="ui-serif, Georgia, 'Noto Serif SC', 'Songti SC', serif" font-size="13" font-weight="700" fill="#2A1D14">石青 · 残金</text>
+
+  <!-- Right Mineral Mural Band Specimen -->
+  <rect x="448" y="102" width="290" height="226" rx="4" fill="#DCC9A8" stroke="#9C7426" stroke-width="1.5"/>
+  <rect x="464" y="118" width="258" height="34" rx="2" fill="#1D5A7A"/>
+  <text x="478" y="139" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#F9F2E4">AZURITE · 石青 #1D5A7A</text>
+  <rect x="464" y="158" width="258" height="34" rx="2" fill="#2D7A64"/>
+  <text x="478" y="179" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#F9F2E4">MALACHITE · 孔雀绿 #2D7A64</text>
+  <rect x="464" y="198" width="258" height="34" rx="2" fill="#B8422B"/>
+  <text x="478" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#F9F2E4">CINNABAR · 朱砂 #B8422B</text>
+  <rect x="464" y="238" width="258" height="34" rx="2" fill="#C49A3A"/>
+  <text x="478" y="259" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#2A1D14">ANTIQUE GOLD · 残金 #C49A3A</text>
+
+  <text x="464" y="302" font-family="ui-serif, Georgia, 'Noto Serif SC', 'Songti SC', serif" font-size="14" font-weight="700" fill="#2A1D14">莫高窟矿物色阶</text>
+  <rect x="678" y="284" width="44" height="26" rx="2" fill="#B8422B"/>
+  <text x="700" y="301" text-anchor="middle" font-family="ui-serif, Georgia, 'Noto Serif SC', 'Songti SC', serif" font-size="12" font-weight="700" fill="#F9F2E4">印鉴</text>
+
+  <rect x="36.0" y="384" width="136.0" height="24" rx="3" fill="#E7DAC2" stroke="rgba(74,48,28,0.38)" stroke-width="1"/>
+  <text x="36.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2A1D14" opacity="0.82">#E7DAC2</text>
+  <text x="172.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#2A1D14" opacity="0.62">风沙岩</text>
+  <rect x="184.0" y="384" width="136.0" height="24" rx="3" fill="#1D5A7A" stroke="rgba(74,48,28,0.38)" stroke-width="1"/>
+  <text x="184.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2A1D14" opacity="0.82">#1D5A7A</text>
+  <text x="320.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#2A1D14" opacity="0.62">石青蓝</text>
+  <rect x="332.0" y="384" width="136.0" height="24" rx="3" fill="#2D7A64" stroke="rgba(74,48,28,0.38)" stroke-width="1"/>
+  <text x="332.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2A1D14" opacity="0.82">#2D7A64</text>
+  <text x="468.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#2A1D14" opacity="0.62">孔雀绿</text>
+  <rect x="480.0" y="384" width="136.0" height="24" rx="3" fill="#B8422B" stroke="rgba(74,48,28,0.38)" stroke-width="1"/>
+  <text x="480.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2A1D14" opacity="0.82">#B8422B</text>
+  <text x="616.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#2A1D14" opacity="0.62">氧化朱</text>
+  <rect x="628.0" y="384" width="136.0" height="24" rx="3" fill="#C49A3A" stroke="rgba(74,48,28,0.38)" stroke-width="1"/>
+  <text x="628.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2A1D14" opacity="0.82">#C49A3A</text>
+  <text x="764.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#2A1D14" opacity="0.62">风化金</text>
+</svg>

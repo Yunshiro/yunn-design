@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <pattern id="carbon" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="rgba(255,255,255,0.04)" stroke-width="3"/>
+    </pattern>
+    <linearGradient id="ti-sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D333C"/>
+      <stop offset="46%" stop-color="#171A20"/>
+      <stop offset="52%" stop-color="#4A5360"/>
+      <stop offset="100%" stop-color="#14171C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="440" fill="#101215"/>
+  <rect width="800" height="440" fill="url(#carbon)"/>
+  <rect x="0.5" y="0.5" width="799" height="439" fill="none" stroke="rgba(155,165,177,0.24)"/>
+
+  <!-- HUD Nav -->
+  <rect x="36" y="24" width="728" height="36" rx="2" fill="#181B20" stroke="rgba(155,165,177,0.24)"/>
+  <rect x="48" y="34" width="16" height="16" rx="1" fill="#E63946"/>
+  <text x="74" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#EEF1F5">03 // AEROSPACE STEALTH</text>
+  <text x="748" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8A939E">TI-6AL-4V // GRADE 5</text>
+
+  <!-- Main Bulkhead -->
+  <rect x="36" y="76" width="728" height="278" rx="3" fill="#181B20" stroke="rgba(155,165,177,0.24)"/>
+  <line x1="37" y1="77" x2="763" y2="77" stroke="rgba(255,255,255,0.12)"/>
+
+  <!-- Corner crosshairs -->
+  <path d="M 48 96 L 48 88 L 56 88 M 752 96 L 752 88 L 744 88" fill="none" stroke="#9BA5B1" stroke-width="1.2"/>
+
+  <text x="64" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#E63946">STEALTH TELEMETRY // ARMED</text>
+  <text x="64" y="162" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="800" fill="#EEF1F5">裸露钛金属与碳纤维</text>
+  <text x="64" y="194" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#8A939E">拉丝枪灰、哑光碳黑、冷白微光与航空警示红</text>
+  <text x="64" y="216" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#8A939E">零霓虹光污染，纯粹依靠暗色金属层次与精密倒角塑形</text>
+
+  <rect x="64" y="256" width="146" height="40" rx="2" fill="#E63946"/>
+  <text x="137" y="281" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FFFFFF">ENGAGE SYSTEM</text>
+
+  <rect x="222" y="256" width="128" height="40" rx="2" fill="#22262E" stroke="rgba(155,165,177,0.38)"/>
+  <text x="286" y="281" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#EEF1F5">MACH 2.10</text>
+
+  <!-- Right Telemetry Block -->
+  <rect x="442" y="102" width="296" height="226" rx="2" fill="#101215" stroke="rgba(155,165,177,0.28)"/>
+  <rect x="458" y="118" width="264" height="104" rx="2" fill="url(#ti-sheen)" stroke="rgba(155,165,177,0.28)"/>
+  <text x="474" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#9BA5B1">VECTOR THRUST // NOMINAL</text>
+  <!-- Telemetry bars -->
+  <rect x="474" y="160" width="232" height="8" rx="1" fill="#101215"/>
+  <rect x="474" y="160" width="186" height="8" rx="1" fill="#9BA5B1"/>
+  <rect x="474" y="178" width="232" height="8" rx="1" fill="#101215"/>
+  <rect x="474" y="178" width="142" height="8" rx="1" fill="#E63946"/>
+  <rect x="474" y="196" width="232" height="8" rx="1" fill="#101215"/>
+  <rect x="474" y="196" width="208" height="8" rx="1" fill="#EEF1F5"/>
+
+  <rect x="458" y="236" width="126" height="76" rx="2" fill="#181B20" stroke="rgba(155,165,177,0.2)"/>
+  <text x="472" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8A939E">ALTITUDE</text>
+  <text x="472" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#EEF1F5">18.4k</text>
+
+  <rect x="596" y="236" width="126" height="76" rx="2" fill="#181B20" stroke="rgba(155,165,177,0.2)"/>
+  <text x="610" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8A939E">CORE TEMP</text>
+  <text x="610" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#E63946">412°C</text>
+
+  <rect x="36.0" y="384" width="136.0" height="24" rx="2" fill="#101215" stroke="rgba(155,165,177,0.35)" stroke-width="1"/>
+  <text x="36.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#EEF1F5" opacity="0.82">#101215</text>
+  <text x="172.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#EEF1F5" opacity="0.62">哑光碳黑</text>
+  <rect x="184.0" y="384" width="136.0" height="24" rx="2" fill="#181B20" stroke="rgba(155,165,177,0.35)" stroke-width="1"/>
+  <text x="184.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#EEF1F5" opacity="0.82">#181B20</text>
+  <text x="320.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#EEF1F5" opacity="0.62">暗钛面板</text>
+  <rect x="332.0" y="384" width="136.0" height="24" rx="2" fill="#E63946" stroke="rgba(155,165,177,0.35)" stroke-width="1"/>
+  <text x="332.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#EEF1F5" opacity="0.82">#E63946</text>
+  <text x="468.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#EEF1F5" opacity="0.62">航空红</text>
+  <rect x="480.0" y="384" width="136.0" height="24" rx="2" fill="#9BA5B1" stroke="rgba(155,165,177,0.35)" stroke-width="1"/>
+  <text x="480.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#EEF1F5" opacity="0.82">#9BA5B1</text>
+  <text x="616.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#EEF1F5" opacity="0.62">拉丝枪灰</text>
+  <rect x="628.0" y="384" width="136.0" height="24" rx="2" fill="#EEF1F5" stroke="rgba(155,165,177,0.35)" stroke-width="1"/>
+  <text x="628.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#EEF1F5" opacity="0.82">#EEF1F5</text>
+  <text x="764.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#EEF1F5" opacity="0.62">冷白光</text>
+</svg>

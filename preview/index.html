@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yunn Design · 语义化设计系统交互预览</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@500;700;900&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --studio-bg: #0e1014;
+      --studio-surface: #161920;
+      --studio-surface-2: #20242d;
+      --studio-border: rgba(255, 255, 255, 0.1);
+      --studio-text: #f3f4f6;
+      --studio-muted: #9aa1ae;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      min-height: 100%;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans SC', -apple-system, sans-serif;
+      background: var(--studio-bg);
+      color: var(--studio-text);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+    .studio-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(14, 16, 20, 0.86);
+      border-bottom: 1px solid var(--studio-border);
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .studio-brand { display: flex; align-items: center; gap: 12px; }
+    .studio-logo {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: conic-gradient(from 90deg, #C8582E, #EA5413, #D7FF00, #2454FF, #0088CC, #C49A3A, #C8582E);
+      display: grid; place-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px; font-weight: 800; color: #0e1014;
+    }
+    .studio-title { font-size: 14px; font-weight: 700; letter-spacing: 0.02em; }
+    .studio-sub { font-size: 11px; color: var(--studio-muted); margin-top: 1px; }
+
+    .studio-controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .seg-control {
+      display: inline-flex;
+      background: var(--studio-surface-2);
+      border: 1px solid var(--studio-border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .seg-btn {
+      padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      color: var(--studio-muted); transition: all 0.18s ease;
+    }
+    .seg-btn.active { background: #ffffff; color: #0e1014; }
+
+    .gallery-wrap { max-width: 1460px; margin: 0 auto; padding: 26px 24px 80px; }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 24px;
+    }
+    @media (max-width: 480px) { .gallery-grid { grid-template-columns: 1fr; } }
+
+    .specimen-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: var(--t-bg);
+      color: var(--t-text);
+      border: var(--t-border-w, 1px) var(--t-border-style, solid) var(--t-border);
+      border-radius: var(--t-radius-lg, 12px);
+      box-shadow: var(--t-shadow, 0 10px 28px rgba(0,0,0,0.2));
+      overflow: hidden;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+      min-height: 365px;
+      isolation: isolate;
+    }
+    .specimen-card:hover { transform: translateY(-5px); }
+    .specimen-card::before, .stage-canvas::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 0;
+    }
+
+    .specimen-inner {
+      position: relative; z-index: 2;
+      display: flex; flex-direction: column; height: 100%; padding: 20px; gap: 14px;
+    }
+    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .card-id-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--t-font-mono, monospace); font-size: 11px;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--t-muted);
+    }
+    .card-num { font-weight: 700; color: var(--t-accent-text, var(--t-accent)); }
+
+    .doc-link {
+      font-family: var(--t-font-mono, monospace); font-size: 10.5px; font-weight: 700;
+      padding: 4px 9px; border-radius: var(--t-radius-sm, 6px);
+      background: var(--t-surface); border: 1px solid var(--t-border);
+      color: var(--t-text); transition: filter 0.15s ease;
+    }
+    .doc-link:hover { filter: brightness(0.94); }
+
+    .card-en {
+      font-family: var(--t-font-mono, monospace); font-size: 10.5px;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--t-muted);
+    }
+    .card-title {
+      font-family: var(--t-font-display); font-size: 24px; line-height: 1.18;
+      font-weight: var(--t-display-weight, 700); letter-spacing: var(--t-tracking-display, -0.02em);
+      color: var(--t-text); margin-top: 3px;
+    }
+    .card-desc { font-family: var(--t-font-body); font-size: 12.5px; line-height: 1.55; color: var(--t-muted); margin-top: 4px; }
+
+    .mini-ui {
+      padding: 14px;
+      background: var(--t-surface);
+      border: var(--t-inner-border-w, 1px) var(--t-border-style, solid) var(--t-border);
+      border-radius: var(--t-radius-md, 10px);
+      box-shadow: var(--t-inner-shadow, none);
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .mini-ui-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .mini-metric { display: flex; align-items: baseline; gap: 6px; }
+    .mini-metric-val { font-family: var(--t-font-display); font-size: 22px; font-weight: 700; line-height: 1; }
+    .mini-metric-label { font-family: var(--t-font-mono, monospace); font-size: 10px; color: var(--t-muted); letter-spacing: 0.06em; }
+    .mini-bars { display: flex; align-items: flex-end; gap: 4px; height: 26px; }
+    .mini-bar { width: 7px; border-radius: 2px; background: var(--t-border-strong, var(--t-border)); }
+    .mini-bar.hi { background: var(--t-accent); }
+    .mini-bar.hi2 { background: var(--t-accent-2); }
+    .mini-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    .t-btn-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 7px 13px; font-family: var(--t-font-body); font-size: 11.5px; font-weight: 700;
+      background: var(--t-accent); color: var(--t-accent-ink);
+      border: var(--t-btn-border, 1px solid transparent);
+      border-radius: var(--t-radius-btn, 6px); box-shadow: var(--t-btn-shadow, none);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .t-btn-primary:hover { filter: brightness(1.06); transform: translateY(-1px); }
+
+    .t-btn-secondary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 7px 12px; font-family: var(--t-font-body); font-size: 11.5px; font-weight: 600;
+      background: var(--t-surface-2, transparent); color: var(--t-text);
+      border: var(--t-inner-border-w, 1px) var(--t-border-style, solid) var(--t-border-strong, var(--t-border));
+      border-radius: var(--t-radius-btn, 6px);
+    }
+
+    .t-chip {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 3px 8px; font-family: var(--t-font-mono, monospace);
+      font-size: 10px; font-weight: 600; border-radius: var(--t-radius-pill, 999px);
+      background: var(--t-chip-bg, var(--t-surface-2));
+      color: var(--t-chip-ink, var(--t-text)); border: 1px solid var(--t-border);
+    }
+    .t-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--t-accent-2, var(--t-accent)); }
+
+    .card-footer {
+      margin-top: auto; padding-top: 8px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      border-top: 1px var(--t-border-style, solid) var(--t-border);
+    }
+    .swatch-row { display: flex; align-items: center; gap: 6px; }
+    .swatch-dot {
+      width: 20px; height: 20px; border-radius: var(--t-swatch-radius, 50%);
+      border: 1px solid rgba(128,128,128,0.38); transition: transform 0.15s ease;
+    }
+    .swatch-dot:hover { transform: scale(1.22); }
+    .enter-link { font-family: var(--t-font-mono, monospace); font-size: 11px; font-weight: 600; opacity: 0.88; }
+
+    /* STAGE */
+    .stage-wrapper { display: none; min-height: calc(100vh - 57px); }
+    .stage-wrapper.active { display: block; }
+    .gallery-section.hidden { display: none; }
+
+    .stage-canvas {
+      position: relative; min-height: calc(100vh - 57px);
+      background: var(--t-bg); color: var(--t-text); font-family: var(--t-font-body);
+      padding: 28px 24px 120px; overflow: hidden; isolation: isolate;
+    }
+    .stage-container {
+      position: relative; z-index: 2; max-width: 1220px; margin: 0 auto;
+      display: flex; flex-direction: column; gap: 28px;
+    }
+    .mock-nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 20px; background: var(--t-surface);
+      border: var(--t-border-w, 1px) var(--t-border-style, solid) var(--t-border);
+      border-radius: var(--t-radius-md, 10px); flex-wrap: wrap; gap: 12px;
+    }
+    .mock-brand { display: flex; align-items: center; gap: 10px; font-family: var(--t-font-display); font-weight: 700; font-size: 16px; }
+    .mock-mark {
+      width: 26px; height: 26px; border-radius: var(--t-radius-sm, 4px);
+      background: var(--t-accent); color: var(--t-accent-ink);
+      display: grid; place-items: center; font-family: var(--t-font-mono, monospace); font-size: 11px; font-weight: 800;
+    }
+    .stage-hero {
+      display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 24px; padding: 36px;
+      background: var(--t-surface);
+      border: var(--t-border-w, 1px) var(--t-border-style, solid) var(--t-border);
+      border-radius: var(--t-radius-lg, 14px); box-shadow: var(--t-shadow, none);
+    }
+    @media (max-width: 900px) { .stage-hero { grid-template-columns: 1fr; padding: 24px; } }
+    .hero-left { display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+    .hero-eyebrow {
+      font-family: var(--t-font-mono, monospace); font-size: 11.5px; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--t-accent-text, var(--t-accent)); font-weight: 700;
+    }
+    .hero-title {
+      font-family: var(--t-font-display); font-size: clamp(30px, 4.4vw, 52px); line-height: 1.08;
+      font-weight: var(--t-display-weight, 700); letter-spacing: var(--t-tracking-display, -0.02em);
+    }
+    .hero-lead { font-size: 15px; line-height: 1.7; color: var(--t-muted); max-width: 560px; }
+    .hero-ctas { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 6px; }
+    .hero-ctas .t-btn-primary, .hero-ctas .t-btn-secondary { padding: 11px 20px; font-size: 13px; }
+
+    .hero-visual {
+      background: var(--t-surface-2, var(--t-bg));
+      border: var(--t-inner-border-w, 1px) var(--t-border-style, solid) var(--t-border);
+      border-radius: var(--t-radius-md, 10px); padding: 22px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+    }
+    .vis-art {
+      height: 132px; border-radius: var(--t-radius-sm, 6px);
+      background: var(--t-art-bg); border: 1px solid var(--t-border);
+      display: flex; align-items: flex-end; justify-content: space-between; padding: 14px;
+    }
+    .vis-art-badge {
+      font-family: var(--t-font-mono, monospace); font-size: 10.5px; font-weight: 700;
+      padding: 4px 9px; border-radius: var(--t-radius-pill, 999px);
+      background: var(--t-bg); color: var(--t-text); border: 1px solid var(--t-border);
+    }
+    .vis-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .vis-stat-box {
+      padding: 10px 12px; background: var(--t-surface);
+      border: 1px var(--t-border-style, solid) var(--t-border);
+      border-radius: var(--t-radius-sm, 6px);
+    }
+    .vis-stat-num { font-family: var(--t-font-display); font-size: 19px; font-weight: 700; }
+    .vis-stat-lbl { font-family: var(--t-font-mono, monospace); font-size: 9.5px; color: var(--t-muted); margin-top: 2px; }
+
+    .palette-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 14px; }
+    .palette-card {
+      background: var(--t-surface);
+      border: var(--t-inner-border-w, 1px) var(--t-border-style, solid) var(--t-border);
+      border-radius: var(--t-radius-md, 8px); overflow: hidden; cursor: pointer; transition: transform 0.16s ease;
+    }
+    .palette-card:hover { transform: translateY(-3px); }
+    .palette-color { height: 74px; border-bottom: 1px solid var(--t-border); }
+    .palette-meta { padding: 11px 13px; display: flex; flex-direction: column; gap: 2px; }
+    .palette-role { font-size: 12px; font-weight: 700; }
+    .palette-hex { font-family: var(--t-font-mono, monospace); font-size: 11px; color: var(--t-muted); }
+
+    .spec-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    @media (max-width: 960px) { .spec-grid { grid-template-columns: 1fr; } }
+    .spec-box {
+      background: var(--t-surface);
+      border: var(--t-border-w, 1px) var(--t-border-style, solid) var(--t-border);
+      border-radius: var(--t-radius-md, 10px); padding: 22px;
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .spec-box h3 {
+      font-family: var(--t-font-mono, monospace); font-size: 11px; text-transform: uppercase;
+      letter-spacing: 0.12em; color: var(--t-muted); padding-bottom: 10px;
+      border-bottom: 1px var(--t-border-style, solid) var(--t-border);
+    }
+    .t-input {
+      width: 100%; padding: 10px 13px; background: var(--t-bg); color: var(--t-text);
+      border: var(--t-inner-border-w, 1px) var(--t-border-style, solid) var(--t-border-strong, var(--t-border));
+      border-radius: var(--t-radius-sm, 6px); font-family: var(--t-font-body); font-size: 13px; outline: none;
+    }
+    .toggle-row { display: flex; align-items: center; justify-content: space-between; font-size: 13px; }
+    .t-switch {
+      width: 42px; height: 24px; border-radius: 999px;
+      background: var(--t-border-strong, var(--t-border)); position: relative; cursor: pointer;
+    }
+    .t-switch::after {
+      content: ""; position: absolute; width: 18px; height: 18px; top: 3px; left: 3px;
+      border-radius: 50%; background: var(--t-bg); transition: transform 0.2s ease;
+    }
+    .t-switch.on { background: var(--t-accent); }
+    .t-switch.on::after { transform: translateX(18px); background: var(--t-accent-ink); }
+
+    .stage-dock {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 120;
+      display: none; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 999px;
+      background: rgba(16, 18, 24, 0.92); backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.16); box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+      color: #fff; max-width: calc(100vw - 24px);
+    }
+    .stage-dock.active { display: flex; }
+    .dock-btn { height: 34px; padding: 0 12px; border-radius: 999px; font-size: 12px; font-weight: 600; color: #e5e7eb; white-space: nowrap; }
+    .dock-btn:hover { background: rgba(255,255,255,0.12); }
+    .dock-select {
+      background: rgba(255,255,255,0.08); color: #fff; border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 999px; padding: 6px 14px; font-size: 12px; font-weight: 600; outline: none; max-width: 250px;
+    }
+    .dock-select option { background: #161920; color: #fff; }
+
+    .toast {
+      position: fixed; top: 74px; right: 24px; z-index: 200;
+      padding: 10px 16px; border-radius: 10px; background: #ffffff; color: #111111;
+      font-size: 12.5px; font-weight: 600; box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+      opacity: 0; transform: translateY(-8px); pointer-events: none; transition: all 0.2s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* ================= 10 CURATED YUNN DESIGN SYSTEMS ================= */
+    [data-theme="adobe-brutalism"] {
+      --t-bg: #F6EFE4; --t-surface: #ECDEC9; --t-surface-2: #E3CFB2;
+      --t-text: #2C170E; --t-muted: #6E4B3A; --t-accent: #C8582E; --t-accent-2: #6D7F63;
+      --t-accent-ink: #FFF8F0; --t-accent-text: #B6481F;
+      --t-border: #3A2014; --t-border-strong: #3A2014; --t-border-w: 2px; --t-inner-border-w: 1.5px;
+      --t-font-display: 'Space Grotesk', 'Noto Sans SC', sans-serif;
+      --t-font-body: 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      --t-font-mono: 'Space Mono', monospace;
+      --t-radius-lg: 0px; --t-radius-md: 0px; --t-radius-sm: 0px; --t-radius-btn: 0px; --t-swatch-radius: 0px;
+      --t-shadow: 8px 8px 0px #3A2014; --t-btn-shadow: 3px 3px 0px #3A2014;
+      --t-art-bg: linear-gradient(115deg, #C8582E 0 52%, #6D7F63 52% 78%, #3A2014 78%);
+    }
+
+    [data-theme="dieter-rams-functional"] {
+      --t-bg: #E5E6E8; --t-surface: #F2F3F4; --t-surface-2: #DCDFE2;
+      --t-text: #141517; --t-muted: #5C616A; --t-accent: #EA5413; --t-accent-2: #141517;
+      --t-accent-ink: #FFFFFF; --t-accent-text: #D9480B;
+      --t-border: #C5C8CE; --t-border-strong: #141517;
+      --t-font-display: 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      --t-font-body: 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      --t-font-mono: 'IBM Plex Mono', monospace;
+      --t-display-weight: 600; --t-radius-lg: 10px; --t-radius-md: 6px; --t-radius-sm: 4px; --t-radius-btn: 999px;
+      --t-shadow: inset 0 1px 0 rgba(255,255,255,0.85), 0 8px 20px rgba(0,0,0,0.08);
+      --t-inner-shadow: inset 0 1px 2px rgba(0,0,0,0.06);
+      --t-art-bg: radial-gradient(#141517 1.3px, #DCDFE2 1.3px);
+    }
+    [data-theme="dieter-rams-functional"] .vis-art { background-size: 9px 9px; }
+
+    [data-theme="aerospace-stealth"] {
+      --t-bg: #101215; --t-surface: #181B20; --t-surface-2: #22262E;
+      --t-text: #EEF1F5; --t-muted: #8A939E; --t-accent: #E63946; --t-accent-2: #9BA5B1;
+      --t-accent-ink: #FFFFFF; --t-accent-text: #FF5461;
+      --t-border: rgba(155,165,177,0.22); --t-border-strong: rgba(238,241,245,0.42);
+      --t-font-display: 'Space Grotesk', 'Noto Sans SC', sans-serif;
+      --t-font-body: 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      --t-font-mono: 'JetBrains Mono', monospace;
+      --t-radius-lg: 4px; --t-radius-md: 3px; --t-radius-sm: 2px; --t-radius-btn: 2px; --t-swatch-radius: 2px;
+      --t-shadow: 0 14px 36px rgba(0,0,0,0.55);
+      --t-art-bg: linear-gradient(135deg, #2B3038 0%, #14171C 45%, #464E59 50%, #16191F 100%);
+    }
+    [data-theme="aerospace-stealth"]::before {
+      background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.025) 0 2px, transparent 2px 6px);
+    }
+
+    [data-theme="thermal-receipt"] {
+      --t-bg: #F1F2EE; --t-surface: #FAFBF8; --t-surface-2: #E7E8E3;
+      --t-text: #111111; --t-muted: #555752; --t-accent: #111111; --t-accent-2: #4A4C47;
+      --t-accent-ink: #FAFBF8; --t-accent-text: #111111;
+      --t-border: #111111; --t-border-strong: #111111; --t-border-style: dashed; --t-border-w: 1.5px;
+      --t-font-display: 'JetBrains Mono', 'Noto Sans SC', monospace;
+      --t-font-body: 'IBM Plex Mono', 'Noto Sans SC', monospace;
+      --t-font-mono: 'JetBrains Mono', monospace;
+      --t-radius-lg: 0px; --t-radius-md: 0px; --t-radius-sm: 0px; --t-radius-btn: 0px; --t-swatch-radius: 0px;
+      --t-shadow: 0 4px 14px rgba(0,0,0,0.08);
+      --t-art-bg: repeating-linear-gradient(90deg, #111 0 3px, transparent 3px 5px, #111 5px 6px, transparent 6px 10px, #111 10px 14px, transparent 14px 16px);
+    }
+
+    [data-theme="bauhaus-primary"] {
+      --t-bg: #F4F1EA; --t-surface: #FFFFFF; --t-surface-2: #F2C200;
+      --t-text: #111111; --t-muted: #454545; --t-accent: #1246A8; --t-accent-2: #D92B2B;
+      --t-accent-ink: #FFFFFF; --t-accent-text: #1246A8;
+      --t-border: #111111; --t-border-strong: #111111; --t-border-w: 2.5px; --t-inner-border-w: 2px;
+      --t-font-display: 'Archivo Black', 'Noto Sans SC', sans-serif;
+      --t-font-body: 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      --t-font-mono: 'JetBrains Mono', monospace;
+      --t-radius-lg: 0px; --t-radius-md: 0px; --t-radius-sm: 0px; --t-radius-btn: 0px; --t-swatch-radius: 0px;
+      --t-shadow: 6px 6px 0 #111111;
+      --t-art-bg: linear-gradient(90deg, #1246A8 0 38%, #F2C200 38% 72%, #D92B2B 72% 100%);
+    }
+
+    [data-theme="acid-swiss-neo-brutal"] {
+      --t-bg: #D7FF00; --t-surface: #FFFFFF; --t-surface-2: #FFFFFF;
+      --t-text: #0A0A0A; --t-muted: #262626; --t-accent: #6C1AFF; --t-accent-2: #0A0A0A;
+      --t-accent-ink: #FFFFFF; --t-accent-text: #560EE0;
+      --t-border: #0A0A0A; --t-border-strong: #0A0A0A; --t-border-w: 2.5px; --t-inner-border-w: 2px;
+      --t-font-display: 'Archivo Black', 'Noto Sans SC', sans-serif;
+      --t-font-body: 'Space Grotesk', 'Noto Sans SC', sans-serif;
+      --t-font-mono: 'JetBrains Mono', monospace;
+      --t-radius-lg: 0px; --t-radius-md: 0px; --t-radius-sm: 0px; --t-radius-btn: 0px; --t-swatch-radius: 0px;
+      --t-shadow: 7px 7px 0 #0A0A0A; --t-chip-bg: #0A0A0A; --t-chip-ink: #D7FF00;
+      --t-art-bg: repeating-linear-gradient(-45deg, #0A0A0A 0 10px, #6C1AFF 10px 20px, #D7FF00 20px 30px);
+    }
+    [data-theme="acid-swiss-neo-brutal"] .t-btn-secondary { background: #D7FF00; color: #0A0A0A; }
+
+    [data-theme="pop-candy-clay"] {
+      --t-bg: #FFF2F6; --t-surface: #FFFFFF; --t-surface-2: #FFF7CF;
+      --t-text: #16141E; --t-muted: #575068; --t-accent: #2454FF; --t-accent-2: #FF3B6B;
+      --t-accent-ink: #FFFFFF; --t-accent-text: #2454FF;
+      --t-border: #16141E; --t-border-strong: #16141E; --t-border-w: 2.5px; --t-inner-border-w: 2px;
+      --t-btn-border: 2px solid #16141E;
+      --t-font-display: 'Syne', 'Noto Sans SC', sans-serif;
+      --t-font-body: 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      --t-font-mono: 'JetBrains Mono', monospace;
+      --t-radius-lg: 22px; --t-radius-md: 16px; --t-radius-sm: 12px; --t-radius-btn: 999px;
+      --t-shadow: 5px 5px 0 #16141E; --t-btn-shadow: 3px 3px 0 #16141E;
+      --t-chip-bg: #FFD43B; --t-chip-ink: #16141E;
+      --t-art-bg: radial-gradient(circle at 25% 30%, #FFD43B 0 28%, transparent 29%), radial-gradient(circle at 72% 65%, #FF3B6B 0 32%, transparent 33%), #2454FF;
+    }
+
+    [data-theme="tadao-ando-concrete"] {
+      --t-bg: #D4D3CE; --t-surface: #DFDED9; --t-surface-2: #C7C6C0;
+      --t-text: #1C1C1A; --t-muted: #5A5955; --t-accent: #1C1C1A; --t-accent-2: #FFFFFF;
+      --t-accent-ink: #F7F7F5; --t-accent-text: #1C1C1A;
+      --t-border: rgba(28,28,26,0.16); --t-border-strong: rgba(28,28,26,0.42);
+      --t-font-display: 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      --t-font-body: 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      --t-font-mono: 'IBM Plex Mono', monospace;
+      --t-display-weight: 500; --t-radius-lg: 2px; --t-radius-md: 2px; --t-radius-sm: 0px; --t-radius-btn: 0px; --t-swatch-radius: 2px;
+      --t-shadow: 0 16px 36px rgba(28,28,26,0.08);
+      --t-art-bg: linear-gradient(122deg, #6E6D69 0 38%, #FFFFFF 38% 52%, #B5B4AE 52% 100%);
+    }
+    [data-theme="tadao-ando-concrete"]::before {
+      background-image: radial-gradient(rgba(28,28,26,0.18) 1.2px, transparent 1.2px);
+      background-size: 36px 36px;
+    }
+
+    [data-theme="clinical-sterile-lab"] {
+      --t-bg: #F1F6FA; --t-surface: #FFFFFF; --t-surface-2: #E5F0F7;
+      --t-text: #0F2332; --t-muted: #587285; --t-accent: #0088CC; --t-accent-2: #12B886;
+      --t-accent-ink: #FFFFFF; --t-accent-text: #0077B3;
+      --t-border: #CFE0EC; --t-border-strong: #0088CC;
+      --t-font-display: 'Space Grotesk', 'Noto Sans SC', sans-serif;
+      --t-font-body: 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      --t-font-mono: 'JetBrains Mono', monospace;
+      --t-radius-lg: 8px; --t-radius-md: 6px; --t-radius-sm: 4px; --t-radius-btn: 4px;
+      --t-chip-bg: #FFE3E3; --t-chip-ink: #C92A2A;
+      --t-shadow: 0 6px 20px rgba(15,35,50,0.06);
+      --t-art-bg: linear-gradient(135deg, #E5F4FF 0%, #B2F2DD 55%, #0088CC 100%);
+    }
+    [data-theme="clinical-sterile-lab"]::before {
+      background-image: linear-gradient(rgba(0,136,204,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(0,136,204,0.05) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    [data-theme="dunhuang-mineral"] {
+      --t-bg: #E7DAC2; --t-surface: #F1E6D2; --t-surface-2: #DCC9A8;
+      --t-text: #2A1D14; --t-muted: #6C533E; --t-accent: #1D5A7A; --t-accent-2: #B8422B;
+      --t-accent-ink: #F9F2E4; --t-accent-text: #184D69;
+      --t-border: rgba(74,48,28,0.26); --t-border-strong: #9C7426; --t-border-w: 1.5px;
+      --t-font-display: 'Noto Serif SC', 'Playfair Display', serif;
+      --t-font-body: 'Noto Sans SC', 'Plus Jakarta Sans', sans-serif;
+      --t-font-mono: 'IBM Plex Mono', monospace;
+      --t-radius-lg: 6px; --t-radius-md: 4px; --t-radius-sm: 3px; --t-radius-btn: 3px;
+      --t-shadow: 0 10px 28px rgba(66,42,20,0.14);
+      --t-art-bg: linear-gradient(125deg, #1D5A7A 0%, #2D7A64 36%, #C49A3A 68%, #B8422B 100%);
+    }
+    [data-theme="dunhuang-mineral"]::before {
+      background-image: radial-gradient(rgba(196,154,58,0.14) 1px, transparent 1px);
+      background-size: 14px 14px;
+    }
+  </style>
+</head>
+<body>
+  <header class="studio-bar">
+    <div class="studio-brand">
+      <div class="studio-logo">YD</div>
+      <div>
+        <div class="studio-title">Yunn Design · 语义化 DESIGN.md 交互预览</div>
+        <div class="studio-sub">点击卡片进入全屏实景体验 · 点击色块复制 Hex · 键盘 ← / → 切换</div>
+      </div>
+    </div>
+    <div class="studio-controls">
+      <div class="seg-control">
+        <button class="seg-btn active" id="btnModeGallery" onclick="setMode('gallery')">总览画廊</button>
+        <button class="seg-btn" id="btnModeStage" onclick="setMode('stage')">全屏体验 (Live)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="gallery-section" id="gallerySection">
+    <div class="gallery-wrap">
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </main>
+
+  <section class="stage-wrapper" id="stageWrapper">
+    <div class="stage-canvas" id="stageCanvas" data-theme="adobe-brutalism">
+      <div class="stage-container" id="stageContent"></div>
+    </div>
+  </section>
+
+  <nav class="stage-dock" id="stageDock">
+    <button class="dock-btn" onclick="setMode('gallery')">← 返回总览</button>
+    <button class="dock-btn" onclick="stepTheme(-1)">‹ 上一套</button>
+    <select class="dock-select" id="dockSelect" onchange="openStage(this.value)"></select>
+    <button class="dock-btn" onclick="stepTheme(1)">下一套 ›</button>
+  </nav>
+
+  <div class="toast" id="toast">已复制</div>
+
+  <script>
+    const SYSTEMS = [
+      {
+        num: '01', slug: 'adobe-brutalism', cn: '沙漠陶土与正午白', en: 'Adobe Brutalism',
+        desc: '烈日石灰白 + 赭石赤陶 + 鼠尾草绿 + 焦褐硬阴影。墨西哥现代主义建筑墙面式的强光影与体量感。',
+        metric: '41°C', metricLabel: 'NOON SHADOW', tag: 'MONOLITHIC',
+        fontLabel: 'Cabinet Grotesk / Space Grotesk + Space Mono',
+        uses: '建筑设计、创意机构、精品酒店、独立消费品牌',
+        swatches: [
+          { role: '烈日石灰', hex: '#F6EFE4' }, { role: '暖沙表面', hex: '#ECDEC9' },
+          { role: '赭石赤陶', hex: '#C8582E' }, { role: '鼠尾草绿', hex: '#6D7F63' }, { role: '焦褐投影', hex: '#3A2014' }
+        ]
+      },
+      {
+        num: '02', slug: 'dieter-rams-functional', cn: '博朗工业与橙色指示灯', en: 'Dieter Rams Functional',
+        desc: '哑光浅灰机身 + 纯黑精密刻度 + 唯一信号橙按钮。德系精密仪器“少，却更好”的秩序美学。',
+        metric: '0.02dB', metricLabel: 'TP-1 PRECISION', tag: 'LESS BUT BETTER',
+        fontLabel: 'Geist / Satoshi + IBM Plex Mono',
+        uses: '音频软件、效率工具、开发者控制台、硬件配套 App',
+        swatches: [
+          { role: '哑光机身灰', hex: '#E5E6E8' }, { role: '冷白面板', hex: '#F2F3F4' },
+          { role: '信号橙键', hex: '#EA5413' }, { role: '纯黑刻度', hex: '#141517' }, { role: '石墨辅灰', hex: '#5C616A' }
+        ]
+      },
+      {
+        num: '03', slug: 'aerospace-stealth', cn: '裸露钛金属与碳纤维', en: 'Aerospace Stealth',
+        desc: '拉丝枪灰 + 哑光碳黑 + 冷白微光 + 航空警示红。隐形战机与极限轻量化装备的冷峻质感。',
+        metric: 'MACH 2.1', metricLabel: 'TI-6AL-4V', tag: 'STEALTH // TI',
+        fontLabel: 'Space Grotesk + JetBrains Mono',
+        uses: '机器人/无人机遥测、DevOps 控制台、硬核科技硬件',
+        swatches: [
+          { role: '哑光碳黑', hex: '#101215' }, { role: '暗钛面板', hex: '#181B20' },
+          { role: '航空警示红', hex: '#E63946' }, { role: '拉丝枪灰', hex: '#9BA5B1' }, { role: '冷白微光', hex: '#EEF1F5' }
+        ]
+      },
+      {
+        num: '04', slug: 'thermal-receipt', cn: '电子墨水与热敏小票', en: 'Thermal Receipt',
+        desc: '冷调热敏纸灰白 + 像素纯黑 + 虚线撕纸与条码分割。极度轻量、反装饰的极客打印票据美学。',
+        metric: '$42.00', metricLabel: 'TXN #882019', tag: 'THERMAL 80MM',
+        fontLabel: 'JetBrains Mono + IBM Plex Mono',
+        uses: '极简记账、票务清单、独立开发者个人站、极客效率工具',
+        swatches: [
+          { role: '热敏灰白', hex: '#F1F2EE' }, { role: '打印纸面', hex: '#FAFBF8' },
+          { role: '网点浅灰', hex: '#E7E8E3' }, { role: '淡墨炭灰', hex: '#555752' }, { role: '像素纯黑', hex: '#111111' }
+        ]
+      },
+      {
+        num: '05', slug: 'bauhaus-primary', cn: '包豪斯原色拼贴', en: 'Bauhaus Primary',
+        desc: '暖画布白 + 饱和钴蓝 + 镉黄 + 铅丹红 + 粗黑网格线。几何图形碰撞与极端排版对比的先锋海报感。',
+        metric: '1919', metricLabel: 'WEIMAR GRID', tag: 'FORM = FUNCTION',
+        fontLabel: 'Archivo Black + Satoshi + JetBrains Mono',
+        uses: '设计大会、艺术教育、创意作品集、文化出版机构',
+        swatches: [
+          { role: '暖画布白', hex: '#F4F1EA' }, { role: '饱和钴蓝', hex: '#1246A8' },
+          { role: '包豪斯镉黄', hex: '#F2C200' }, { role: '铅丹朱红', hex: '#D92B2B' }, { role: '粗黑结构', hex: '#111111' }
+        ]
+      },
+      {
+        num: '06', slug: 'acid-swiss-neo-brutal', cn: '酸性瑞士海报', en: 'Acid Swiss Neo-Brutal',
+        desc: '刺眼荧光黄绿铺底 + 纯黑超粗无衬线 + 电光紫 + 纯白反相。高电压冲击力的先锋工作室风。',
+        metric: '100%', metricLabel: 'MAX VOLTAGE', tag: 'NO COMPROMISE',
+        fontLabel: 'Archivo Black + Space Grotesk + JetBrains Mono',
+        uses: '黑客松、电音节、先锋设计工作室、颠覆型产品发布页',
+        swatches: [
+          { role: '酸性荧光绿', hex: '#D7FF00' }, { role: '电光亮紫', hex: '#6C1AFF' },
+          { role: '绝对炭黑', hex: '#0A0A0A' }, { role: '反相纯白', hex: '#FFFFFF' }, { role: '深沥青灰', hex: '#262626' }
+        ]
+      },
+      {
+        num: '07', slug: 'pop-candy-clay', cn: '糖霜孟菲斯与波普贴纸', en: 'Pop Candy Clay',
+        desc: '奶油粉白底 + 饱和电蓝 + 草莓红 + 波普鹅黄 + 粗黑描边硬阴影。像可捏的软陶与潮玩包装。',
+        metric: '+999', metricLabel: 'DOPAMINE HIT', tag: 'STICKER POP!',
+        fontLabel: 'Syne + Plus Jakarta Sans + JetBrains Mono',
+        uses: '潮玩盲盒、社交娱乐、趣味教育、轻快消费级应用',
+        swatches: [
+          { role: '奶油粉白', hex: '#FFF2F6' }, { role: '饱和电蓝', hex: '#2454FF' },
+          { role: '草莓糖红', hex: '#FF3B6B' }, { role: '波普鹅黄', hex: '#FFD43B' }, { role: '漫画粗黑', hex: '#16141E' }
+        ]
+      },
+      {
+        num: '08', slug: 'tadao-ando-concrete', cn: '清水混凝土与天光', en: 'Tadao Ando Concrete',
+        desc: '冷暖水泥灰层级 + 模板拉杆孔阵 + 一束高纯度天光白 + 阴影深炭。极简几何与静谧空间秩序。',
+        metric: '09:00', metricLabel: 'LIGHT SHAFT', tag: 'CONCRETE GRID',
+        fontLabel: 'Geist / Satoshi + IBM Plex Mono',
+        uses: '建筑展馆、极简硬件、沉思型写作阅读应用、高端地产',
+        swatches: [
+          { role: '清水水泥灰', hex: '#D4D3CE' }, { role: '受光浅灰', hex: '#DFDED9' },
+          { role: '高纯天光白', hex: '#FFFFFF' }, { role: '墙影深灰', hex: '#6E6D69' }, { role: '深炭黑', hex: '#1C1C1A' }
+        ]
+      },
+      {
+        num: '09', slug: 'clinical-sterile-lab', cn: '医院无菌实验室', en: 'Clinical Sterile Lab',
+        desc: '冷调医用白 + 生理盐水蓝 + 消毒薄荷绿 + 极克制生物警示红标。极致洁净理性的科研实验室风。',
+        metric: 'ISO-5', metricLabel: 'CLEANROOM OK', tag: 'BIO-SAFE 01',
+        fontLabel: 'Space Grotesk + Geist + JetBrains Mono',
+        uses: '生物科技、精准医疗、科研分析 SaaS、未来主义诊断工具',
+        swatches: [
+          { role: '医用无菌白', hex: '#F1F6FA' }, { role: '生理盐水蓝', hex: '#0088CC' },
+          { role: '消毒薄荷绿', hex: '#12B886' }, { role: '警示红标', hex: '#C92A2A' }, { role: '临床深蓝', hex: '#0F2332' }
+        ]
+      },
+      {
+        num: '10', slug: 'dunhuang-mineral', cn: '敦煌矿物颜料与风沙', en: 'Dunhuang Mineral',
+        desc: '风化沙岩米 + 石青蓝 + 孔雀石绿 + 氧化朱红 + 风化残金。粗颗粒哑光矿物感与厚重东方张力。',
+        metric: '莫高', metricLabel: 'MINERAL PIGMENT', tag: '石青 · 残金',
+        fontLabel: 'Noto Serif SC + Playfair Display + IBM Plex Mono',
+        uses: '数字文化展陈、文创品牌、东方叙事游戏官网、出版阅读',
+        swatches: [
+          { role: '风化沙岩米', hex: '#E7DAC2' }, { role: '石青矿物蓝', hex: '#1D5A7A' },
+          { role: '孔雀石绿', hex: '#2D7A64' }, { role: '氧化朱砂红', hex: '#B8422B' }, { role: '风化残金', hex: '#C49A3A' }
+        ]
+      }
+    ];
+
+    let currentMode = 'gallery';
+    let currentSlug = SYSTEMS[0].slug;
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(t._timer);
+      t._timer = setTimeout(() => t.classList.remove('show'), 1800);
+    }
+
+    function copyText(text, label) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(label || `已复制 ${text}`));
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); ta.remove();
+        showToast(label || `已复制 ${text}`);
+      }
+    }
+
+    function renderGallery() {
+      document.getElementById('galleryGrid').innerHTML = SYSTEMS.map(s => `
+        <article class="specimen-card" data-theme="${s.slug}" onclick="openStage('${s.slug}')">
+          <div class="specimen-inner">
+            <div class="card-top">
+              <div class="card-id-badge"><span class="card-num">#${s.num}</span><span>/</span><span>YUNN DESIGN</span></div>
+              <a class="doc-link" href="../systems/${s.slug}/DESIGN.md" onclick="event.stopPropagation()">DESIGN.md ↗</a>
+            </div>
+            <div>
+              <div class="card-en">${s.en}</div>
+              <h2 class="card-title">${s.cn}</h2>
+              <p class="card-desc">${s.desc}</p>
+            </div>
+            <div class="mini-ui">
+              <div class="mini-ui-row">
+                <div class="mini-metric">
+                  <span class="mini-metric-val">${s.metric}</span>
+                  <span class="mini-metric-label">${s.metricLabel}</span>
+                </div>
+                <div class="mini-bars">
+                  <span class="mini-bar" style="height:40%"></span>
+                  <span class="mini-bar hi2" style="height:74%"></span>
+                  <span class="mini-bar" style="height:52%"></span>
+                  <span class="mini-bar hi" style="height:100%"></span>
+                  <span class="mini-bar hi2" style="height:66%"></span>
+                </div>
+              </div>
+              <div class="mini-actions">
+                <span class="t-btn-primary">主按钮 CTA</span>
+                <span class="t-btn-secondary">次级按钮</span>
+                <span class="t-chip"><span class="t-dot"></span>${s.tag}</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <div class="swatch-row">
+                ${s.swatches.map(sw => `
+                  <button class="swatch-dot" style="background:${sw.hex}" title="${sw.role} ${sw.hex}"
+                    onclick="event.stopPropagation(); copyText('${sw.hex}', '已复制 ${sw.role} ${sw.hex}')"></button>
+                `).join('')}
+              </div>
+              <span class="enter-link">全屏体验 →</span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderDockSelect() {
+      document.getElementById('dockSelect').innerHTML = SYSTEMS.map(s =>
+        `<option value="${s.slug}" ${s.slug === currentSlug ? 'selected' : ''}>#${s.num} ${s.cn} · ${s.en}</option>`
+      ).join('');
+    }
+
+    function renderStage(slug) {
+      const s = SYSTEMS.find(x => x.slug === slug) || SYSTEMS[0];
+      currentSlug = s.slug;
+      document.getElementById('stageCanvas').setAttribute('data-theme', s.slug);
+
+      document.getElementById('stageContent').innerHTML = `
+        <header class="mock-nav">
+          <div class="mock-brand">
+            <span class="mock-mark">${s.num}</span>
+            <span>${s.en}</span>
+          </div>
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+            <span class="t-chip"><span class="t-dot"></span>${s.tag}</span>
+            <a class="t-btn-primary" href="../systems/${s.slug}/DESIGN.md">打开 DESIGN.md ↗</a>
+          </div>
+        </header>
+
+        <section class="stage-hero">
+          <div class="hero-left">
+            <div class="hero-eyebrow">YUNN DESIGN #${s.num} · ${s.en.toUpperCase()}</div>
+            <h1 class="hero-title">${s.cn}</h1>
+            <p class="hero-lead">${s.desc}</p>
+            <div class="hero-ctas">
+              <button class="t-btn-primary" onclick="copyText('${s.swatches.map(x => x.role + ': ' + x.hex).join(' | ')}', '已复制整套配色参数')">复制全套色值</button>
+              <button class="t-btn-secondary" onclick="stepTheme(1)">下一套风格 →</button>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div style="display:flex;justify-content:space-between;font-family:var(--t-font-mono);font-size:11px;color:var(--t-muted);">
+              <span>SPECIMEN // ${s.slug.toUpperCase()}</span><span>${s.metricLabel}</span>
+            </div>
+            <div class="vis-art">
+              <span class="vis-art-badge">${s.en}</span>
+              <span class="vis-art-badge">${s.metric}</span>
+            </div>
+            <div class="vis-stats">
+              <div class="vis-stat-box"><div class="vis-stat-num">${s.metric}</div><div class="vis-stat-lbl">SIGNATURE</div></div>
+              <div class="vis-stat-box"><div class="vis-stat-num">05</div><div class="vis-stat-lbl">TOKENS</div></div>
+              <div class="vis-stat-box"><div class="vis-stat-num">AA+</div><div class="vis-stat-lbl">CONTRAST</div></div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div style="font-family:var(--t-font-mono);font-size:11px;letter-spacing:0.12em;color:var(--t-muted);margin-bottom:12px;">
+            COLOR PALETTE / 点击色卡复制 HEX
+          </div>
+          <div class="palette-grid">
+            ${s.swatches.map(sw => `
+              <div class="palette-card" onclick="copyText('${sw.hex}', '已复制 ${sw.role} ${sw.hex}')">
+                <div class="palette-color" style="background:${sw.hex}"></div>
+                <div class="palette-meta">
+                  <span class="palette-role">${sw.role}</span>
+                  <span class="palette-hex">${sw.hex}</span>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+
+        <section class="spec-grid">
+          <div class="spec-box">
+            <h3>01 / Typography 排印系统</h3>
+            <div style="font-family:var(--t-font-display);font-size:30px;font-weight:var(--t-display-weight,700);">字形气质 Aa 永</div>
+            <div style="font-family:var(--t-font-mono);font-size:11.5px;color:var(--t-accent-text,var(--t-accent));">${s.fontLabel}</div>
+            <p style="font-size:13.5px;line-height:1.65;color:var(--t-muted);">反模板排印体系，详见对应目录下的 <code>DESIGN.md</code>。</p>
+          </div>
+          <div class="spec-box">
+            <h3>02 / Interactive Controls 控件状态</h3>
+            <input class="t-input" type="text" value="聚焦体验输入框样式..." aria-label="输入框示例" />
+            <div class="toggle-row"><span>启用主强调色状态</span><div class="t-switch on" onclick="this.classList.toggle('on')"></div></div>
+            <div class="toggle-row"><span>微弱材质肌理叠层</span><div class="t-switch" onclick="this.classList.toggle('on')"></div></div>
+          </div>
+          <div class="spec-box">
+            <h3>03 / Usage 适用场景</h3>
+            <p style="font-size:13.5px;line-height:1.65;color:var(--t-muted);"><strong style="color:var(--t-text);">推荐场景：</strong>${s.uses}</p>
+            <div style="margin-top:auto;display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="t-btn-primary" href="../systems/${s.slug}/DESIGN.md">阅读完整 DESIGN.md</a>
+              <button class="t-btn-secondary" onclick="setMode('gallery')">返回画廊</button>
+            </div>
+          </div>
+        </section>
+      `;
+      renderDockSelect();
+    }
+
+    function setMode(mode) {
+      currentMode = mode;
+      const isStage = mode === 'stage';
+      document.getElementById('gallerySection').classList.toggle('hidden', isStage);
+      document.getElementById('stageWrapper').classList.toggle('active', isStage);
+      document.getElementById('stageDock').classList.toggle('active', isStage);
+      document.getElementById('btnModeGallery').classList.toggle('active', !isStage);
+      document.getElementById('btnModeStage').classList.toggle('active', isStage);
+      if (isStage) { renderStage(currentSlug); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    }
+
+    function openStage(slug) { currentSlug = slug; setMode('stage'); }
+    function stepTheme(delta) {
+      const idx = SYSTEMS.findIndex(s => s.slug === currentSlug);
+      renderStage(SYSTEMS[(idx + delta + SYSTEMS.length) % SYSTEMS.length].slug);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+      if (currentMode === 'stage') {
+        if (e.key === 'ArrowRight') stepTheme(1);
+        else if (e.key === 'ArrowLeft') stepTheme(-1);
+        else if (e.key === 'Escape') setMode('gallery');
+      }
+    });
+
+    document.getElementById('btnModeGallery').textContent = `总览画廊 (${SYSTEMS.length})`;
+    renderGallery();
+    renderDockSelect();
+  </script>
+</body>
+</html>

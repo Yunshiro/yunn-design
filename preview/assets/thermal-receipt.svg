@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <rect width="800" height="440" fill="#F1F2EE"/>
+  <rect x="1" y="1" width="798" height="438" fill="none" stroke="#111111" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <!-- Top Strip -->
+  <rect x="36" y="24" width="728" height="36" fill="#FAFBF8" stroke="#111111" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="52" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#111111">04 // THERMAL RECEIPT 80MM</text>
+  <text x="748" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#555752">E-INK MONOCHROME // TXN #882019</text>
+
+  <!-- Main Ticket Container -->
+  <rect x="36" y="76" width="728" height="278" fill="#FAFBF8" stroke="#111111" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <!-- Left Masthead -->
+  <rect x="64" y="102" width="128" height="22" fill="#111111"/>
+  <text x="128" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FAFBF8">NO COLOR // RAW</text>
+
+  <text x="64" y="164" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="800" fill="#111111">电子墨水与热敏小票</text>
+  <text x="64" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#555752">冷调热敏纸灰白 + 像素纯黑 + 虚线撕纸分割</text>
+  <text x="64" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#555752">极度轻量、反装饰、仅靠黑白反相与条码构建层次</text>
+
+  <line x1="64" y1="238" x2="394" y2="238" stroke="#111111" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <rect x="64" y="258" width="154" height="42" fill="#111111"/>
+  <text x="141" y="284" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#FAFBF8">[ PRINT SPEC ]</text>
+
+  <rect x="230" y="258" width="128" height="42" fill="#FAFBF8" stroke="#111111" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="294" y="284" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#111111">TOTAL $42.00</text>
+
+  <!-- Right Itemized Receipt Slip -->
+  <rect x="448" y="96" width="290" height="238" fill="#F1F2EE" stroke="#111111" stroke-width="1.5"/>
+  <text x="593" y="120" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#111111">*** YUNN DESIGN SLIP ***</text>
+  <line x1="464" y1="132" x2="722" y2="132" stroke="#111111" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <text x="468" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#111111">01. TYPOGRAPHY ......... MONO</text>
+  <text x="468" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#111111">02. BORDER-RADIUS ....... 0PX</text>
+  <text x="468" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#111111">03. CHROMA HUE .......... 0%</text>
+  <line x1="464" y1="216" x2="722" y2="216" stroke="#111111" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="468" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#111111">CONTRAST RATIO       16.8 : 1</text>
+
+  <rect x="472" y="246" width="8" height="46" fill="#111111"/><rect x="488" y="246" width="2" height="46" fill="#111111"/><rect x="500" y="246" width="4" height="46" fill="#111111"/><rect x="518" y="246" width="2" height="46" fill="#111111"/><rect x="528" y="246" width="8" height="46" fill="#111111"/><rect x="542" y="246" width="6" height="46" fill="#111111"/><rect x="556" y="246" width="4" height="46" fill="#111111"/><rect x="574" y="246" width="2" height="46" fill="#111111"/><rect x="586" y="246" width="2" height="46" fill="#111111"/><rect x="600" y="246" width="4" height="46" fill="#111111"/><rect x="610" y="246" width="6" height="46" fill="#111111"/><rect x="624" y="246" width="8" height="46" fill="#111111"/><rect x="638" y="246" width="4" height="46" fill="#111111"/><rect x="652" y="246" width="10" height="46" fill="#111111"/><rect x="668" y="246" width="4" height="46" fill="#111111"/>
+  <text x="593" y="314" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="3" fill="#111111">882019-2026-04</text>
+
+  <rect x="36.0" y="384" width="136.0" height="24" rx="0" fill="#F1F2EE" stroke="#111111" stroke-width="1"/>
+  <text x="36.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#111111" opacity="0.82">#F1F2EE</text>
+  <text x="172.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#111111" opacity="0.62">热敏灰</text>
+  <rect x="184.0" y="384" width="136.0" height="24" rx="0" fill="#FAFBF8" stroke="#111111" stroke-width="1"/>
+  <text x="184.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#111111" opacity="0.82">#FAFBF8</text>
+  <text x="320.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#111111" opacity="0.62">打印纸</text>
+  <rect x="332.0" y="384" width="136.0" height="24" rx="0" fill="#E7E8E3" stroke="#111111" stroke-width="1"/>
+  <text x="332.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#111111" opacity="0.82">#E7E8E3</text>
+  <text x="468.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#111111" opacity="0.62">网点灰</text>
+  <rect x="480.0" y="384" width="136.0" height="24" rx="0" fill="#555752" stroke="#111111" stroke-width="1"/>
+  <text x="480.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#111111" opacity="0.82">#555752</text>
+  <text x="616.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#111111" opacity="0.62">淡墨灰</text>
+  <rect x="628.0" y="384" width="136.0" height="24" rx="0" fill="#111111" stroke="#111111" stroke-width="1"/>
+  <text x="628.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#111111" opacity="0.82">#111111</text>
+  <text x="764.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#111111" opacity="0.62">像素黑</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <pattern id="tie-rods" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="18" r="1.6" fill="#1C1C1A" opacity="0.22"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="440" fill="#D4D3CE"/>
+  <rect width="800" height="440" fill="url(#tie-rods)"/>
+  <rect x="0.5" y="0.5" width="799" height="439" fill="none" stroke="rgba(28,28,26,0.2)"/>
+
+  <!-- Minimal Architectural Top Seam -->
+  <rect x="36" y="24" width="728" height="36" fill="#DFDED9" stroke="rgba(28,28,26,0.18)"/>
+  <text x="52" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#1C1C1A">08 // TADAO ANDO CONCRETE</text>
+  <text x="748" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#5A5955">09:00 · LIGHT SHAFT</text>
+
+  <!-- Main Concrete Wall Plane -->
+  <rect x="36" y="76" width="728" height="278" fill="#DFDED9" stroke="rgba(28,28,26,0.18)"/>
+  <line x1="446" y1="76" x2="446" y2="354" stroke="rgba(28,28,26,0.16)"/>
+
+  <!-- Left Sanctuary Copy -->
+  <text x="66" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2" fill="#5A5955">CHURCH OF LIGHT // MONOLITH</text>
+  <text x="66" y="168" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="500" fill="#1C1C1A">清水混凝土与天光</text>
+  <text x="66" y="202" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#5A5955">冷暖水泥灰层级、模板拉杆孔阵与深炭阴影</text>
+  <text x="66" y="225" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#5A5955">以一束高纯度天光白切割空间，呈现宗教般的静谧秩序</text>
+
+  <rect x="66" y="264" width="144" height="42" fill="#1C1C1A"/>
+  <text x="138" y="290" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#F7F7F5">进入空间规范</text>
+
+  <rect x="224" y="264" width="122" height="42" fill="#FFFFFF" stroke="rgba(28,28,26,0.28)"/>
+  <text x="285" y="290" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#1C1C1A">PURE LIGHT</text>
+
+  <!-- Right Skylight Architectural Shaft -->
+  <rect x="466" y="98" width="276" height="234" fill="#C7C6C0" stroke="rgba(28,28,26,0.18)"/>
+  <polygon points="466,98 594,98 524,332 466,332" fill="#6E6D69"/>
+  <polygon points="594,98 638,98 568,332 524,332" fill="#FFFFFF"/>
+  <polygon points="638,98 742,98 742,332 568,332" fill="#B5B4AE"/>
+  <!-- Concrete formwork dots on right wall -->
+  <circle cx="496" cy="134" r="2" fill="#1C1C1A" opacity="0.35"/>
+  <circle cx="690" cy="134" r="2" fill="#1C1C1A" opacity="0.35"/>
+  <circle cx="496" cy="296" r="2" fill="#1C1C1A" opacity="0.35"/>
+  <circle cx="690" cy="296" r="2" fill="#1C1C1A" opacity="0.35"/>
+  <rect x="626" y="286" width="100" height="30" fill="#1C1C1A"/>
+  <text x="676" y="305" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#FFFFFF">ZERO HUE</text>
+
+  <rect x="36.0" y="384" width="136.0" height="24" rx="1" fill="#D4D3CE" stroke="rgba(28,28,26,0.3)" stroke-width="1"/>
+  <text x="36.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#1C1C1A" opacity="0.82">#D4D3CE</text>
+  <text x="172.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#1C1C1A" opacity="0.62">清水灰</text>
+  <rect x="184.0" y="384" width="136.0" height="24" rx="1" fill="#DFDED9" stroke="rgba(28,28,26,0.3)" stroke-width="1"/>
+  <text x="184.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#1C1C1A" opacity="0.82">#DFDED9</text>
+  <text x="320.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#1C1C1A" opacity="0.62">受光面</text>
+  <rect x="332.0" y="384" width="136.0" height="24" rx="1" fill="#FFFFFF" stroke="rgba(28,28,26,0.3)" stroke-width="1"/>
+  <text x="332.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#1C1C1A" opacity="0.82">#FFFFFF</text>
+  <text x="468.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#1C1C1A" opacity="0.62">天光白</text>
+  <rect x="480.0" y="384" width="136.0" height="24" rx="1" fill="#6E6D69" stroke="rgba(28,28,26,0.3)" stroke-width="1"/>
+  <text x="480.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#1C1C1A" opacity="0.82">#6E6D69</text>
+  <text x="616.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#1C1C1A" opacity="0.62">墙影灰</text>
+  <rect x="628.0" y="384" width="136.0" height="24" rx="1" fill="#1C1C1A" stroke="rgba(28,28,26,0.3)" stroke-width="1"/>
+  <text x="628.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#1C1C1A" opacity="0.82">#1C1C1A</text>
+  <text x="764.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#1C1C1A" opacity="0.62">深炭黑</text>
+</svg>

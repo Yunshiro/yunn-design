@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <pattern id="lab-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(0,136,204,0.09)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="440" fill="#F1F6FA"/>
+  <rect width="800" height="440" fill="url(#lab-grid)"/>
+  <rect x="0.5" y="0.5" width="799" height="439" fill="none" stroke="#CFE0EC"/>
+
+  <!-- Lab Top Header -->
+  <rect x="36" y="24" width="728" height="36" rx="6" fill="#FFFFFF" stroke="#CFE0EC"/>
+  <circle cx="56" cy="42" r="4.5" fill="#12B886"/>
+  <text x="70" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F2332">09 // CLINICAL STERILE LAB</text>
+  <rect x="650" y="31" width="102" height="22" rx="4" fill="#FFE3E3" stroke="#FFA8A8"/>
+  <text x="701" y="46" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C92A2A">BIO-SAFE 01</text>
+
+  <!-- Main Sterile Panel -->
+  <rect x="36" y="76" width="728" height="278" rx="8" fill="#FFFFFF" stroke="#CFE0EC"/>
+
+  <!-- Left Content -->
+  <rect x="64" y="102" width="126" height="22" rx="4" fill="#E5F0F7" stroke="#CFE0EC"/>
+  <text x="127" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#0077B3">ISO-5 CLEANROOM</text>
+
+  <text x="64" y="164" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" fill="#0F2332">医院无菌实验室</text>
+  <text x="64" y="196" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#587285">冷调医用白、生理盐水蓝、消毒薄荷绿与微弱红标</text>
+  <text x="64" y="218" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#587285">极致洁净、精准刻度与冷静理性的科研诊断体验</text>
+
+  <rect x="64" y="256" width="144" height="40" rx="4" fill="#0088CC"/>
+  <text x="136" y="281" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">运行样本分析</text>
+
+  <rect x="220" y="256" width="122" height="40" rx="4" fill="#F1F6FA" stroke="#CFE0EC"/>
+  <text x="281" y="281" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#0F2332">99.4% OK</text>
+
+  <!-- Right Diagnostic Monitor -->
+  <rect x="444" y="100" width="296" height="230" rx="6" fill="#F1F6FA" stroke="#CFE0EC"/>
+  <rect x="458" y="114" width="268" height="122" rx="4" fill="#FFFFFF" stroke="#CFE0EC"/>
+  <line x1="458" y1="154" x2="726" y2="154" stroke="#E5F0F7" stroke-width="1"/>
+  <line x1="458" y1="194" x2="726" y2="194" stroke="#E5F0F7" stroke-width="1"/>
+  <!-- Assay Waveform -->
+  <polyline points="468,196 502,196 520,174 536,204 556,136 574,212 592,166 618,182 652,150 684,174 716,160"
+            fill="none" stroke="#0088CC" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="556" cy="136" r="4" fill="#12B886"/>
+  <circle cx="652" cy="150" r="4" fill="#C92A2A"/>
+  <text x="470" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#587285">ASSAY SPECTRUM // REALTIME</text>
+
+  <rect x="458" y="248" width="128" height="68" rx="4" fill="#FFFFFF" stroke="#CFE0EC"/>
+  <text x="470" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#587285">STERILITY</text>
+  <text x="470" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#12B886">ISO-5</text>
+
+  <rect x="598" y="248" width="128" height="68" rx="4" fill="#FFFFFF" stroke="#CFE0EC"/>
+  <text x="610" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#587285">TEMP CTRL</text>
+  <text x="610" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#0F2332">21.4°C</text>
+
+  <rect x="36.0" y="384" width="136.0" height="24" rx="4" fill="#F1F6FA" stroke="#B8D2E3" stroke-width="1"/>
+  <text x="36.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F2332" opacity="0.82">#F1F6FA</text>
+  <text x="172.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#0F2332" opacity="0.62">医用白</text>
+  <rect x="184.0" y="384" width="136.0" height="24" rx="4" fill="#0088CC" stroke="#B8D2E3" stroke-width="1"/>
+  <text x="184.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F2332" opacity="0.82">#0088CC</text>
+  <text x="320.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#0F2332" opacity="0.62">盐水蓝</text>
+  <rect x="332.0" y="384" width="136.0" height="24" rx="4" fill="#12B886" stroke="#B8D2E3" stroke-width="1"/>
+  <text x="332.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F2332" opacity="0.82">#12B886</text>
+  <text x="468.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#0F2332" opacity="0.62">薄荷绿</text>
+  <rect x="480.0" y="384" width="136.0" height="24" rx="4" fill="#C92A2A" stroke="#B8D2E3" stroke-width="1"/>
+  <text x="480.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F2332" opacity="0.82">#C92A2A</text>
+  <text x="616.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#0F2332" opacity="0.62">警示红</text>
+  <rect x="628.0" y="384" width="136.0" height="24" rx="4" fill="#0F2332" stroke="#B8D2E3" stroke-width="1"/>
+  <text x="628.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F2332" opacity="0.82">#0F2332</text>
+  <text x="764.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#0F2332" opacity="0.62">临床深蓝</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <pattern id="hazard" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="24" fill="#0A0A0A"/>
+      <rect x="8" width="8" height="24" fill="#6C1AFF"/>
+      <rect x="16" width="8" height="24" fill="#D7FF00"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="440" fill="#D7FF00"/>
+  <rect x="1.25" y="1.25" width="797.5" height="437.5" fill="none" stroke="#0A0A0A" stroke-width="2.5"/>
+
+  <!-- Top Inverted Ticker -->
+  <rect x="36" y="24" width="728" height="36" fill="#0A0A0A"/>
+  <text x="52" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#D7FF00">06 // ACID SWISS NEO-BRUTAL /// MAX VOLTAGE 100%</text>
+  <text x="748" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FFFFFF">NO COMPROMISE</text>
+
+  <!-- Main Stark White Card with Hard Black Offset Shadow -->
+  <rect x="44" y="84" width="728" height="272" fill="#0A0A0A"/>
+  <rect x="36" y="76" width="728" height="272" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2.5"/>
+
+  <!-- Left Poster Typography -->
+  <rect x="64" y="102" width="136" height="24" fill="#0A0A0A"/>
+  <text x="132" y="118" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#D7FF00">HIGH VOLTAGE // 06</text>
+
+  <text x="64" y="168" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="900" fill="#0A0A0A">酸性瑞士海报</text>
+  <text x="64" y="199" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#262626">刺眼荧光黄绿铺底、纯黑超粗无衬线与电光紫硬撞</text>
+  <text x="64" y="221" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#262626">高饱和强压迫感，先锋工作室与黑客松的视觉炸弹</text>
+
+  <rect x="68" y="260" width="152" height="44" fill="#0A0A0A"/>
+  <rect x="64" y="256" width="152" height="44" fill="#6C1AFF" stroke="#0A0A0A" stroke-width="2.5"/>
+  <text x="140" y="283" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#FFFFFF">LAUNCH NOW →</text>
+
+  <rect x="232" y="256" width="122" height="44" fill="#D7FF00" stroke="#0A0A0A" stroke-width="2.5"/>
+  <text x="293" y="283" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0A0A0A">0PX SHARP</text>
+
+  <!-- Right Spec Box -->
+  <rect x="448" y="102" width="290" height="220" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2.5"/>
+  <rect x="448" y="102" width="290" height="72" fill="url(#hazard)" stroke="#0A0A0A" stroke-width="2.5"/>
+  <rect x="466" y="192" width="120" height="54" fill="#0A0A0A"/>
+  <text x="526" y="227" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#D7FF00">100%</text>
+  <rect x="598" y="192" width="122" height="54" fill="#6C1AFF" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="659" y="227" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#FFFFFF">7PX</text>
+  <text x="466" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#0A0A0A">GRID: 12-COL SWISS BRUTAL</text>
+  <text x="466" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626">TYPE: ARCHIVO BLACK / SYNE</text>
+
+  <rect x="36.0" y="384" width="136.0" height="24" rx="0" fill="#D7FF00" stroke="#0A0A0A" stroke-width="1"/>
+  <text x="36.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0A0A0A" opacity="0.82">#D7FF00</text>
+  <text x="172.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#0A0A0A" opacity="0.62">荧光黄绿</text>
+  <rect x="184.0" y="384" width="136.0" height="24" rx="0" fill="#6C1AFF" stroke="#0A0A0A" stroke-width="1"/>
+  <text x="184.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0A0A0A" opacity="0.82">#6C1AFF</text>
+  <text x="320.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#0A0A0A" opacity="0.62">电光亮紫</text>
+  <rect x="332.0" y="384" width="136.0" height="24" rx="0" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1"/>
+  <text x="332.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0A0A0A" opacity="0.82">#0A0A0A</text>
+  <text x="468.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#0A0A0A" opacity="0.62">绝对炭黑</text>
+  <rect x="480.0" y="384" width="136.0" height="24" rx="0" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+  <text x="480.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0A0A0A" opacity="0.82">#FFFFFF</text>
+  <text x="616.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#0A0A0A" opacity="0.62">反相纯白</text>
+  <rect x="628.0" y="384" width="136.0" height="24" rx="0" fill="#262626" stroke="#0A0A0A" stroke-width="1"/>
+  <text x="628.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0A0A0A" opacity="0.82">#262626</text>
+  <text x="764.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#0A0A0A" opacity="0.62">深沥青</text>
+</svg>
