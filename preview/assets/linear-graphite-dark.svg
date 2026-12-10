@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <rect width="800" height="440" fill="#08090A"/>
+  <rect x="0.5" y="0.5" width="799" height="439" fill="none" stroke="rgba(255,255,255,0.09)"/>
+
+  <!-- Sleek Top Bar -->
+  <rect x="36" y="24" width="728" height="36" rx="10" fill="#0F1012" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="56" cy="42" r="5" fill="#F7F8F8"/>
+  <text x="72" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#F7F8F8">14 // LINEAR GRAPHITE DARK</text>
+  <text x="748" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#62666D">COOL GRAPHITE · SPECULAR RIM</text>
+
+  <!-- Main Graphite Panel with top 1px specular sheen -->
+  <rect x="36" y="76" width="728" height="278" rx="14" fill="#141518" stroke="rgba(255,255,255,0.08)"/>
+  <line x1="50" y1="77" x2="750" y2="77" stroke="rgba(255,255,255,0.16)"/>
+
+  <!-- Left Content -->
+  <rect x="64" y="106" width="150" height="24" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+  <circle cx="78" cy="118" r="3.5" fill="#5E6AD2"/>
+  <text x="89" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#D0D6E0">QUIET WORKSPACE</text>
+
+  <text x="64" y="170" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="600" letter-spacing="-1" fill="#F7F8F8">深石墨高光暗调</text>
+  <text x="64" y="202" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#8A8F98">微冷深石墨底、顶边 1px 高光描边与极静灰阶</text>
+  <text x="64" y="224" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#8A8F98">比纯黑更柔和一档，专为长时间深度工作打磨</text>
+
+  <rect x="64" y="262" width="144" height="40" rx="8" fill="#F7F8F8"/>
+  <text x="136" y="287" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#08090A">进入工作台</text>
+
+  <rect x="220" y="262" width="122" height="40" rx="8" fill="#1C1E22" stroke="rgba(255,255,255,0.12)"/>
+  <text x="281" y="287" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F7F8F8">⌘ K PALETTE</text>
+
+  <!-- Right Issue List Mockup -->
+  <rect x="442" y="102" width="296" height="226" rx="12" fill="#0F1012" stroke="rgba(255,255,255,0.08)"/>
+  <line x1="454" y1="103" x2="726" y2="103" stroke="rgba(255,255,255,0.14)"/>
+  <text x="462" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8F98">ACTIVE CYCLE · YUN-14</text>
+  <line x1="442" y1="142" x2="738" y2="142" stroke="rgba(255,255,255,0.07)"/>
+
+  <rect x="456" y="154" width="268" height="42" rx="8" fill="#141518" stroke="rgba(255,255,255,0.07)"/>
+  <circle cx="472" cy="175" r="3.5" fill="#5E6AD2"/>
+  <text x="484" y="179" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#F7F8F8">顶边 1px 玻璃高光描边</text>
+  <text x="712" y="179" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#62666D">YUN-01</text>
+
+  <rect x="456" y="206" width="268" height="42" rx="8" fill="#141518" stroke="rgba(255,255,255,0.07)"/>
+  <circle cx="472" cy="227" r="3.5" fill="#8A8F98"/>
+  <text x="484" y="231" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#F7F8F8">冷银低光晕久读文字</text>
+  <text x="712" y="231" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#62666D">YUN-02</text>
+
+  <rect x="456" y="258" width="268" height="54" rx="8" fill="#1C1E22" stroke="rgba(255,255,255,0.09)"/>
+  <text x="470" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8A8F98">DARK COMFORT</text>
+  <text x="470" y="302" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#F7F8F8">ZERO HALATION</text>
+  <rect x="652" y="274" width="58" height="22" rx="5" fill="#F7F8F8"/>
+  <text x="681" y="289" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#08090A">AAA</text>
+
+  <rect x="36.0" y="384" width="136.0" height="24" rx="5" fill="#08090A" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <text x="36.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F7F8F8" opacity="0.85">#08090A</text>
+  <text x="172.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#F7F8F8" opacity="0.62">深石墨底</text>
+  <rect x="184.0" y="384" width="136.0" height="24" rx="5" fill="#141518" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <text x="184.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F7F8F8" opacity="0.85">#141518</text>
+  <text x="320.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#F7F8F8" opacity="0.62">面板灰</text>
+  <rect x="332.0" y="384" width="136.0" height="24" rx="5" fill="#222429" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <text x="332.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F7F8F8" opacity="0.85">#222429</text>
+  <text x="468.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#F7F8F8" opacity="0.62">微高光边</text>
+  <rect x="480.0" y="384" width="136.0" height="24" rx="5" fill="#8A8F98" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <text x="480.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F7F8F8" opacity="0.85">#8A8F98</text>
+  <text x="616.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#F7F8F8" opacity="0.62">冷银正文</text>
+  <rect x="628.0" y="384" width="136.0" height="24" rx="5" fill="#F7F8F8" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <text x="628.0" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F7F8F8" opacity="0.85">#F7F8F8</text>
+  <text x="764.0" y="423" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#F7F8F8" opacity="0.62">雪白主字</text>
+</svg>

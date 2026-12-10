@@ -137,6 +137,46 @@
       <code>#E7DAC2</code> <code>#1D5A7A</code> <code>#2D7A64</code> <code>#B8422B</code> <code>#C49A3A</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="./systems/vercel-geist-light/DESIGN.md">
+        <img src="./preview/assets/vercel-geist-light.svg" alt="11 Vercel Geist Light Preview" width="100%" />
+      </a>
+      <br />
+      <strong>11 · <a href="./systems/vercel-geist-light/DESIGN.md">精密黑白网格 (Vercel Geist Light)</a></strong><br />
+      <sub>纯净白底、6 级精密中性灰阶、1px 十字交叉结构线与负字距无衬线排印，极致干净的现代极客感。</sub><br />
+      <code>#FFFFFF</code> <code>#FAFAFA</code> <code>#EAEAEA</code> <code>#666666</code> <code>#171717</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="./systems/notion-clean-light/DESIGN.md">
+        <img src="./preview/assets/notion-clean-light.svg" alt="12 Notion Clean Light Preview" width="100%" />
+      </a>
+      <br />
+      <strong>12 · <a href="./systems/notion-clean-light/DESIGN.md">温润纸感黑白 (Notion Clean Light)</a></strong><br />
+      <sub>纯净白底配微暖 1% 石灰灰面、柔和圆角与敦实炭黑，通透亲和、久读零压迫的知识工作台质感。</sub><br />
+      <code>#FFFFFF</code> <code>#F7F7F5</code> <code>#EFEFED</code> <code>#615D59</code> <code>#191918</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="./systems/vercel-geist-dark/DESIGN.md">
+        <img src="./preview/assets/vercel-geist-dark.svg" alt="13 Vercel Geist Dark Preview" width="100%" />
+      </a>
+      <br />
+      <strong>13 · <a href="./systems/vercel-geist-dark/DESIGN.md">黑曜微光网格 (Vercel Geist Dark)</a></strong><br />
+      <sub>深黑曜底面、1px 半透微光白线与十字锚点、防眩光柔白字与纯白反相按钮，零霓虹暗黑标杆。</sub><br />
+      <code>#0A0A0A</code> <code>#111111</code> <code>#262626</code> <code>#888888</code> <code>#EDEDED</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="./systems/linear-graphite-dark/DESIGN.md">
+        <img src="./preview/assets/linear-graphite-dark.svg" alt="14 Linear Graphite Dark Preview" width="100%" />
+      </a>
+      <br />
+      <strong>14 · <a href="./systems/linear-graphite-dark/DESIGN.md">深石墨高光暗调 (Linear Graphite Dark)</a></strong><br />
+      <sub>微冷深石墨底、顶边 1px 玻璃高光描边与低光晕冷银文字，专为长时间深度工作打磨的极静暗调。</sub><br />
+      <code>#08090A</code> <code>#141518</code> <code>#222429</code> <code>#8A8F98</code> <code>#F7F8F8</code>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -156,6 +196,10 @@
 | `08` | **清水混凝土与天光** | `tadao-ando-concrete` | 水泥灰阶、拉杆孔、纯白天光 | 建筑展馆、极简硬件、沉思阅读写作工具 | [DESIGN.md](./systems/tadao-ando-concrete/DESIGN.md) |
 | `09` | **医院无菌实验室** | `clinical-sterile-lab` | 医用冷白、网格、微红标 | 生物科技、精准医疗、科研分析 SaaS | [DESIGN.md](./systems/clinical-sterile-lab/DESIGN.md) |
 | `10` | **敦煌矿物颜料与风沙** | `dunhuang-mineral` | 沙岩颗粒、石青朱砂残金 | 数字博物馆、文创品牌、东方叙事游戏与出版 | [DESIGN.md](./systems/dunhuang-mineral/DESIGN.md) |
+| `11` | **精密黑白网格** | `vercel-geist-light` | 纯白炭黑、6 级灰阶、1px 网格 | 开发者平台、AI 工具、云基础设施、SaaS 官网 | [DESIGN.md](./systems/vercel-geist-light/DESIGN.md) |
+| `12` | **温润纸感黑白** | `notion-clean-light` | 纯白微暖灰、柔和圆角、高可读 | 知识库、笔记写作工具、个人博客、轻盈 SaaS | [DESIGN.md](./systems/notion-clean-light/DESIGN.md) |
+| `13` | **黑曜微光网格** | `vercel-geist-dark` | 深黑曜、1px 微光白线、白反相 | 暗黑优先开发者产品、AI 控制台、极客官网 | [DESIGN.md](./systems/vercel-geist-dark/DESIGN.md) |
+| `14` | **深石墨高光暗调** | `linear-graphite-dark` | 冷石墨暗底、顶边高光、极静 | 项目管理、研发工作台、AI Agent 桌面级应用 | [DESIGN.md](./systems/linear-graphite-dark/DESIGN.md) |
 
 ---
 

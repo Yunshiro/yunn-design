@@ -6,7 +6,7 @@
   <title>Yunn Design · 语义化设计系统交互预览</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@500;700;900&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@500;700;900&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --studio-bg: #0e1014;
@@ -476,6 +476,70 @@
       background-image: radial-gradient(rgba(196,154,58,0.14) 1px, transparent 1px);
       background-size: 14px 14px;
     }
+
+    [data-theme="vercel-geist-light"] {
+      --t-bg: #FFFFFF; --t-surface: #FAFAFA; --t-surface-2: #F5F5F5;
+      --t-text: #171717; --t-muted: #666666; --t-accent: #171717; --t-accent-2: #0070F3;
+      --t-accent-ink: #FFFFFF; --t-accent-text: #171717;
+      --t-border: #EAEAEA; --t-border-strong: #D4D4D4;
+      --t-font-display: 'Geist', 'Noto Sans SC', sans-serif;
+      --t-font-body: 'Geist', 'Noto Sans SC', sans-serif;
+      --t-font-mono: 'Geist Mono', monospace;
+      --t-tracking-display: -0.04em; --t-display-weight: 600;
+      --t-radius-lg: 12px; --t-radius-md: 8px; --t-radius-sm: 6px; --t-radius-btn: 8px; --t-swatch-radius: 5px;
+      --t-shadow: 0 1px 2px rgba(0,0,0,0.03);
+      --t-art-bg: linear-gradient(135deg, #FFFFFF 0%, #F5F5F5 52%, #EAEAEA 100%);
+    }
+    [data-theme="vercel-geist-light"]::before {
+      background-image: linear-gradient(rgba(0,0,0,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.035) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    [data-theme="notion-clean-light"] {
+      --t-bg: #FFFFFF; --t-surface: #F7F7F5; --t-surface-2: #EFEFED;
+      --t-text: #191918; --t-muted: #615D59; --t-accent: #191918; --t-accent-2: #0075DE;
+      --t-accent-ink: #FFFFFF; --t-accent-text: #191918;
+      --t-border: rgba(25,25,24,0.09); --t-border-strong: rgba(25,25,24,0.18);
+      --t-font-display: 'Geist', 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      --t-font-body: 'Geist', 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      --t-font-mono: 'Geist Mono', monospace;
+      --t-tracking-display: -0.035em; --t-display-weight: 600;
+      --t-radius-lg: 16px; --t-radius-md: 12px; --t-radius-sm: 8px; --t-radius-btn: 8px; --t-swatch-radius: 6px;
+      --t-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.04);
+      --t-art-bg: linear-gradient(135deg, #FFFFFF 0%, #F7F7F5 55%, #E8E8E5 100%);
+    }
+
+    [data-theme="vercel-geist-dark"] {
+      --t-bg: #0A0A0A; --t-surface: #111111; --t-surface-2: #171717;
+      --t-text: #EDEDED; --t-muted: #888888; --t-accent: #EDEDED; --t-accent-2: #3291FF;
+      --t-accent-ink: #0A0A0A; --t-accent-text: #EDEDED;
+      --t-border: rgba(255,255,255,0.11); --t-border-strong: rgba(255,255,255,0.24);
+      --t-font-display: 'Geist', 'Noto Sans SC', sans-serif;
+      --t-font-body: 'Geist', 'Noto Sans SC', sans-serif;
+      --t-font-mono: 'Geist Mono', monospace;
+      --t-tracking-display: -0.04em; --t-display-weight: 600;
+      --t-radius-lg: 12px; --t-radius-md: 8px; --t-radius-sm: 6px; --t-radius-btn: 8px; --t-swatch-radius: 5px;
+      --t-shadow: inset 0 1px 0 rgba(255,255,255,0.06);
+      --t-art-bg: linear-gradient(135deg, #171717 0%, #0A0A0A 55%, #242424 100%);
+    }
+    [data-theme="vercel-geist-dark"]::before {
+      background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    [data-theme="linear-graphite-dark"] {
+      --t-bg: #08090A; --t-surface: #141518; --t-surface-2: #1C1E22;
+      --t-text: #F7F8F8; --t-muted: #8A8F98; --t-accent: #F7F8F8; --t-accent-2: #5E6AD2;
+      --t-accent-ink: #08090A; --t-accent-text: #F7F8F8;
+      --t-border: rgba(255,255,255,0.08); --t-border-strong: rgba(255,255,255,0.16);
+      --t-font-display: 'Geist', 'Noto Sans SC', sans-serif;
+      --t-font-body: 'Geist', 'Noto Sans SC', sans-serif;
+      --t-font-mono: 'Geist Mono', monospace;
+      --t-tracking-display: -0.03em; --t-display-weight: 600;
+      --t-radius-lg: 14px; --t-radius-md: 10px; --t-radius-sm: 6px; --t-radius-btn: 8px; --t-swatch-radius: 5px;
+      --t-shadow: inset 0 1px 0 rgba(255,255,255,0.07), 0 12px 32px rgba(0,0,0,0.45);
+      --t-art-bg: linear-gradient(135deg, #1C1E22 0%, #0F1012 55%, #262930 100%);
+    }
   </style>
 </head>
 <body>
@@ -626,6 +690,50 @@
         swatches: [
           { role: '风化沙岩米', hex: '#E7DAC2' }, { role: '石青矿物蓝', hex: '#1D5A7A' },
           { role: '孔雀石绿', hex: '#2D7A64' }, { role: '氧化朱砂红', hex: '#B8422B' }, { role: '风化残金', hex: '#C49A3A' }
+        ]
+      },
+      {
+        num: '11', slug: 'vercel-geist-light', cn: '精密黑白网格', en: 'Vercel Geist Light',
+        desc: '纯净白底 + 6 级精密中性灰阶 + 1px 十字交叉结构线 + 负字距无衬线排印。冷静、锐利的现代硅谷极客美学。',
+        metric: '17.8:1', metricLabel: 'WCAG AAA', tag: '1PX GRID',
+        fontLabel: 'Geist + Geist Mono + Noto Sans SC',
+        uses: '开发者平台、AI 工具、云基础设施、SaaS 官网、技术文档',
+        swatches: [
+          { role: '纯白画布', hex: '#FFFFFF' }, { role: '微灰表面', hex: '#FAFAFA' },
+          { role: '1px 细线', hex: '#EAEAEA' }, { role: '正文灰字', hex: '#666666' }, { role: '炭黑主墨', hex: '#171717' }
+        ]
+      },
+      {
+        num: '12', slug: 'notion-clean-light', cn: '温润纸感黑白', en: 'Notion Clean Light',
+        desc: '纯白画布配微暖 1% 石灰灰面 #F7F7F5、柔和圆角与敦实炭黑。通透、亲和、零压迫的长期阅读与知识工作台。',
+        metric: '66CH', metricLabel: 'READING FLOW', tag: 'WARM MONO',
+        fontLabel: 'Geist + Plus Jakarta Sans + Geist Mono',
+        uses: '知识库、笔记写作工具、个人博客、现代轻盈 SaaS',
+        swatches: [
+          { role: '纯净纸白', hex: '#FFFFFF' }, { role: '微暖石面', hex: '#F7F7F5' },
+          { role: '悬停浅灰', hex: '#EFEFED' }, { role: '暖石板字', hex: '#615D59' }, { role: '敦实炭黑', hex: '#191918' }
+        ]
+      },
+      {
+        num: '13', slug: 'vercel-geist-dark', cn: '黑曜微光网格', en: 'Vercel Geist Dark',
+        desc: '深黑曜底面 + 1px 半透微光白线与十字锚点 + 柔和防眩光 #EDEDED 文字与纯白反相按钮。零霓虹的暗黑标杆。',
+        metric: '14ms', metricLabel: 'EDGE VOID', tag: 'DARK 1PX',
+        fontLabel: 'Geist + Geist Mono + Noto Sans SC',
+        uses: '暗黑优先开发者产品、AI 控制台、基础设施官网、极客作品集',
+        swatches: [
+          { role: '黑曜底面', hex: '#0A0A0A' }, { role: '微抬暗面', hex: '#111111' },
+          { role: '微光细线', hex: '#262626' }, { role: '中性灰字', hex: '#888888' }, { role: '柔白反相', hex: '#EDEDED' }
+        ]
+      },
+      {
+        num: '14', slug: 'linear-graphite-dark', cn: '深石墨高光暗调', en: 'Linear Graphite Dark',
+        desc: '微冷深石墨底 + 顶边 1px 玻璃高光描边 + 低光晕冷银文字。比纯黑更柔和一档，专为长时间深度工作打磨。',
+        metric: '⌘ K', metricLabel: 'GRAPHITE UI', tag: 'SPECULAR RIM',
+        fontLabel: 'Geist + Geist Mono + Noto Sans SC',
+        uses: '项目管理、研发协作工作台、AI Agent 桌面级应用',
+        swatches: [
+          { role: '深石墨底', hex: '#08090A' }, { role: '面板深灰', hex: '#141518' },
+          { role: '微高光边', hex: '#222429' }, { role: '冷银正文', hex: '#8A8F98' }, { role: '雪白主字', hex: '#F7F8F8' }
         ]
       }
     ];
